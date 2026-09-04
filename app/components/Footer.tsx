@@ -3,9 +3,12 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { ChevronDown, Loader2 } from "lucide-react";
 import { PCoLogo } from "./Navbar";
+import { useCurrency, SUPPORTED_CURRENCIES, SupportedCurrency } from "../context/CurrencyContext";
 
 export default function Footer() {
+  const { currency, setCurrency, isLoadingRate } = useCurrency();
   const [interest, setInterest] = useState<"ALL" | "MENS" | "WOMENS">("ALL");
   const [email, setEmail] = useState("");
 
@@ -214,10 +217,40 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* Country Selector */}
+            {/* Currency Selector Dropdown */}
             <div className="flex flex-col items-start sm:items-end justify-between self-end sm:self-auto space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 border border-white/20 hover:border-white text-[11px] font-mono uppercase tracking-[0.14em] transition-colors cursor-pointer bg-black/40">
-                <span>COUNTRY: 🇳🇬 NG (₦/NGN)</span>
+              <label htmlFor="footer-currency-select" className="sr-only">
+                Select Store Currency
+              </label>
+              <div className="relative inline-flex items-center border border-white/20 hover:border-white transition-colors bg-black/50 pl-3 pr-2 py-1.5 focus-within:border-white">
+                <span className="text-[10px] sm:text-[11px] font-mono uppercase tracking-[0.14em] text-stone-300 select-none shrink-0 mr-1.5 font-bold">
+                  CURRENCY:
+                </span>
+                <select
+                  id="footer-currency-select"
+                  value={currency}
+                  onChange={(e) => setCurrency(e.target.value as SupportedCurrency)}
+                  disabled={isLoadingRate}
+                  aria-label="Select store currency"
+                  className="appearance-none bg-transparent text-white text-[10.5px] sm:text-[11px] font-mono uppercase tracking-[0.14em] pr-5 focus:outline-none cursor-pointer"
+                >
+                  {SUPPORTED_CURRENCIES.map((opt) => (
+                    <option
+                      key={opt.code}
+                      value={opt.code}
+                      className="bg-stone-900 text-white font-mono py-1.5"
+                    >
+                      {opt.flag} {opt.code} ({opt.symbol})
+                    </option>
+                  ))}
+                </select>
+                <div className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-stone-300">
+                  {isLoadingRate ? (
+                    <Loader2 size={12} className="animate-spin text-[#c28b5b]" />
+                  ) : (
+                    <ChevronDown size={12} strokeWidth={2} />
+                  )}
+                </div>
               </div>
             </div>
           </div>

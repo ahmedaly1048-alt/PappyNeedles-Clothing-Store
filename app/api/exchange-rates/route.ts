@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
-  const to = (searchParams.get('to') || 'PKR').toUpperCase();
+  const to = (searchParams.get('to') || 'USD').toUpperCase();
   const apiKey = (process.env.EXCHANGE_RATE_API || '').replace(/['"]/g, '').trim();
 
   if (!apiKey || to === 'NGN') {
