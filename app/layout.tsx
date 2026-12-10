@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "P&CO - Craft & Quality Store",
-  description: "British design built for life.",
+  title: "PappyNeedles Culture",
+  description: "Contemporary African fashion rooted in Yoruba heritage.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

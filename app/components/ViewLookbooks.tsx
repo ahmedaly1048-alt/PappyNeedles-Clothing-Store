@@ -15,11 +15,11 @@ interface LookbookArticle {
 const articles: LookbookArticle[] = [
   {
     id: 1,
-    title: "4D CULTURE CAMPAIGN",
+    title: "PAPPYNEEDLES CULTURE CAMPAIGN",
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/03/IMG-20260301-WA0059.jpg",
     href: "#4d-culture-campaign",
     description:
-      "A celebration of collective identity and contemporary Afrocentric streetwear. Shot on location, our latest 4D Culture campaign explores bold structured outerwear, relaxed bomber silhouettes, and signature handwoven Aso-Oke accessories designed for modern everyday utility......",
+      "A contemporary portrait of African identity. This collection brings expressive silhouettes, thoughtful colour, and handwoven Aso Ofi details together in timeless pieces designed for everyday modern living.",
   },
   {
     id: 2,
@@ -27,7 +27,7 @@ const articles: LookbookArticle[] = [
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA0022.jpg",
     href: "#aso-oke-craftsmanship",
     description:
-      "Rooted in generations of West African artisanal weaving, our signature backpack blends hand-loomed indigo and terracotta Aso-Oke textiles with genuine leather flap closures and custom brass hardware, built to endure every journey......",
+      "Rooted in generations of Yoruba weaving, this collection honours the rhythm and texture of Aso Ofi. Traditional patterns are translated into refined unisex forms with a distinctly modern point of view.",
   },
   {
     id: 3,
@@ -35,7 +35,7 @@ const articles: LookbookArticle[] = [
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA00731.jpg",
     href: "#artisan-woven-goods",
     description:
-      "Meticulously handcrafted from natural coiled fiber, this statement basket bag highlights sculptural texture and raw minimalist elegance. Finished with dual reinforced handles and our engraved 4D Culture wooden brand plate......",
+      "From Adire-inspired dyes to carefully crafted accessories, every piece celebrates African artistry. Natural textures, sculptural details, and handcrafted finishes give each design a story of its own.",
   },
 ];
 

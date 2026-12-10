@@ -25,7 +25,7 @@ const slidesData: SlideItem[] = [
   {
     id: 1,
     image: "/carousel/slider1.jpg",
-    title: "AUTUMN 2026",
+    title: "PAPPYNEEDLES 2026",
     buttons: [
       { label: "SHOP MEN'S", href: "#mens" },
       { label: "SHOP WOMEN'S", href: "#womens" },
@@ -34,7 +34,7 @@ const slidesData: SlideItem[] = [
   {
     id: 2,
     image: "/carousel/slider2.jpg",
-    title: "WINTER EXPEDITION",
+    title: "THE ADIRE EDIT",
     buttons: [
       { label: "SHOP MEN'S", href: "#mens" },
       { label: "SHOP WOMEN'S", href: "#womens" },
@@ -43,7 +43,7 @@ const slidesData: SlideItem[] = [
   {
     id: 3,
     image: "/carousel/slider3.jpg",
-    title: "NEW ARRIVALS 2026",
+    title: "NEW CULTURE ARRIVALS",
     buttons: [
       { label: "SHOP MEN'S", href: "#mens" },
       { label: "SHOP WOMEN'S", href: "#womens" },
@@ -52,7 +52,7 @@ const slidesData: SlideItem[] = [
   {
     id: 4,
     image: "/carousel/slider1.jpg",
-    title: "HERITAGE GOODS",
+    title: "ASO-OKE HERITAGE",
     buttons: [
       { label: "SHOP MEN'S", href: "#mens" },
       { label: "SHOP WOMEN'S", href: "#womens" },
@@ -61,7 +61,7 @@ const slidesData: SlideItem[] = [
   {
     id: 5,
     image: "/carousel/slider2.jpg",
-    title: "ROAD & TRAIL",
+    title: "CONTEMPORARY AFRICA",
     buttons: [
       { label: "SHOP MEN'S", href: "#mens" },
       { label: "SHOP WOMEN'S", href: "#womens" },

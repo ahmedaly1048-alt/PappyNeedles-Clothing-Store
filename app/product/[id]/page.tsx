@@ -89,17 +89,16 @@ export default function ProductDetailPage({
           <span>BACK</span>
         </Link>
 
-        {/* P&CO Logo */}
-        <Link href="/" className="flex items-center gap-0 font-black tracking-tight text-black text-lg leading-none select-none">
-          <span className="font-black text-[22px] tracking-tight">P&amp;</span>
-          <span className="relative font-black text-[22px] tracking-tight">
-            C
-            <span className="absolute -top-[5px] -right-[5px] w-[13px] h-[13px] rounded-full border-[1.5px] border-black pointer-events-none" />
-          </span>
-          <span className="relative font-black text-[22px] tracking-tight ml-[8px]">
-            O
-            <span className="absolute -bottom-[3px] left-0 w-full h-[2px] bg-black" />
-          </span>
+        {/* PappyNeedles brand logo */}
+        <Link href="/" aria-label="PappyNeedles Culture home" className="flex items-center justify-center">
+          <Image
+            src="/logo.png"
+            alt="PappyNeedles"
+            width={388}
+            height={388}
+            priority
+            className="h-50 w-102 object-contain brightness-0"
+          />
         </Link>
 
         <div className="flex items-center gap-2.5">
@@ -132,7 +131,9 @@ export default function ProductDetailPage({
         <p className="text-[9.5px] font-mono tracking-[0.14em] uppercase text-stone-500">
           <Link href="/" className="hover:text-black transition-colors">HOME</Link>
           <span className="mx-1.5">/</span>
-          <span className="capitalize">{product.category === "mens" ? "MEN'S" : "WOMEN'S"}</span>
+          <span className="capitalize">
+            {product.category === "mens" ? "MEN'S" : product.category === "womens" ? "WOMEN'S" : "GOODS"}
+          </span>
           <span className="mx-1.5">/</span>
           <span className="text-black font-bold">{product.title}</span>
         </p>
@@ -259,7 +260,7 @@ export default function ProductDetailPage({
 
             {/* Category Pill */}
             <p className="text-[9.5px] font-mono font-bold tracking-[0.18em] uppercase text-[#8f6f4d] border border-[#8f6f4d]/50 inline-flex px-2.5 py-1 self-start">
-              {product.category === "mens" ? "MEN'S" : "WOMEN'S"}
+              {product.category === "mens" ? "MEN'S" : product.category === "womens" ? "WOMEN'S" : "GOODS"}
             </p>
 
             {/* Title */}

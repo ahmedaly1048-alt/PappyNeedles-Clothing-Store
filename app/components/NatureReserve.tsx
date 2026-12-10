@@ -12,7 +12,7 @@ export default function NatureReserve() {
         <div className="relative w-full min-h-[360px] sm:min-h-[460px] md:min-h-[520px] lg:min-h-[600px] border-b md:border-b-0 md:border-r border-black bg-stone-100 overflow-hidden">
           <Image
             src="/lookbook/hat-pic.jpg"
-            alt="Mt. Regent Nature Reserve"
+            alt="PappyNeedles Culture collection"
             fill
             className="object-cover object-center"
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -24,17 +24,15 @@ export default function NatureReserve() {
           <div className="max-w-[480px] space-y-5 sm:space-y-6">
             {/* Title */}
             <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[28px] font-black tracking-[0.18em] uppercase text-black font-sans leading-tight">
-              MT. REGENT NATURE RESERVE
+              ROOTED IN CULTURE
             </h2>
 
             {/* Narrative Description */}
             <p className="font-mono text-xs sm:text-[13px] text-stone-800 leading-relaxed max-w-[440px] mx-auto">
-              Our autumn collection takes inspiration from the landscapes of
-              the great outdoors. Taking its roots from heritage workwear and
-              traditional outdoor clothing, it brings together hardwearing
-              ripstop, waxed canvas, heavyweight denim, brushed flannel and
-              textured knits, built around the layers needed as the seasons
-              change.
+              PappyNeedles Culture celebrates Yoruba heritage through modern
+              luxury. Reimagined Aso Ofi and Adire textiles meet considered
+              silhouettes, exceptional craftsmanship, and contemporary elegance
+              in unisex pieces made to move African culture forward.
             </p>
 
             {/* CTA Link */}

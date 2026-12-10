@@ -53,6 +53,11 @@ function ProductCard({ product }: { product: ProductItem }) {
 
   return (
     <div className="group relative flex flex-col h-full bg-white border-r border-black select-none">
+      <Link
+        href={`/product/${product.id}`}
+        aria-label={`View ${product.title}`}
+        className="absolute inset-0 z-10"
+      />
       {/* Product Image / Slider Area */}
       <div className="relative flex-1 w-full bg-[#f4f3f0] overflow-hidden min-h-[300px]">
         {/* Top Badges */}
@@ -169,10 +174,7 @@ function ProductCard({ product }: { product: ProductItem }) {
       </div>
 
       {/* Product Information Card Footer */}
-      <Link
-        href={`/product/${product.id}`}
-        className="border-t border-black px-3.5 py-3 bg-white flex flex-col justify-between shrink-0 space-y-2 hover:bg-stone-50 transition-colors"
-      >
+      <div className="border-t border-black px-3.5 py-3 bg-white flex flex-col justify-between shrink-0 space-y-2 group-hover:bg-stone-50 transition-colors">
         {/* Title */}
         <h3 className="text-[10.5px] font-black tracking-[0.14em] uppercase text-black line-clamp-1 font-sans">
           {product.title}
@@ -187,7 +189,7 @@ function ProductCard({ product }: { product: ProductItem }) {
             VIEW →
           </span>
         </div>
-      </Link>
+      </div>
     </div>
   );
 }

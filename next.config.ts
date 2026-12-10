@@ -2,22 +2,17 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    qualities: [75, 90],
     remotePatterns: [
       {
-        protocol: "https",
-        hostname: "pappyneedles.co.uk",
-      },
-      {
         protocol: "http",
         hostname: "pappyneedles.co.uk",
+        pathname: "/**",
       },
       {
         protocol: "https",
-        hostname: "*.pappyneedles.co.uk",
-      },
-      {
-        protocol: "http",
-        hostname: "*.pappyneedles.co.uk",
+        hostname: "pappyneedles.co.uk",
+        pathname: "/**",
       },
     ],
   },

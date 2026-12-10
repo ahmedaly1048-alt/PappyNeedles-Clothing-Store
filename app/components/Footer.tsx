@@ -22,7 +22,7 @@ export default function Footer() {
       <div className="absolute inset-0 z-0">
         <Image
           src="/carousel/slider2.jpg"
-          alt="P&CO Journey"
+          alt="PappyNeedles Culture"
           fill
           className="object-cover object-center opacity-30 scale-105"
         />
@@ -38,10 +38,10 @@ export default function Footer() {
                 key={copyIdx}
                 className="flex items-center gap-24 shrink-0 pr-24 sm:pr-32 md:pr-40 lg:pr-48 text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black uppercase tracking-tight text-white/95 font-sans"
               >
-                <span>CLOTHING</span>
-                <span>FOR</span>
-                <span>PURPOSEFUL</span>
-                <span>LIVING</span>
+                <span>HERITAGE</span>
+                <span>IN</span>
+                <span>CONTEMPORARY</span>
+                <span>FORM</span>
               </div>
             ))}
           </div>
@@ -203,8 +203,8 @@ export default function Footer() {
               </span>
               <div className="space-y-3 text-[11px] font-mono tracking-[0.14em] uppercase text-stone-300">
                 <div>
-                  <p className="text-white font-bold">103 COMMERCIAL ST,</p>
-                  <p>LONDON E1 6DG</p>
+                  <p className="text-white font-bold">PAPPYNEEDLES CULTURE</p>
+                  <p>LAGOS, NIGERIA</p>
                 </div>
                 <div className="text-stone-400 space-y-0.5 text-[10.5px]">
                   <p>MON-FRI: 11-7</p>
@@ -225,8 +225,8 @@ export default function Footer() {
 
         {/* ================= 4. BOTTOM COPYRIGHT BAR ================= */}
         <div className="w-full px-6 sm:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[10px] font-mono tracking-[0.18em] uppercase text-stone-500 bg-black/60">
-          <div>CLARK &amp; TIMMS LTD.</div>
-          <div>SITE BY SHOPIFY AGENCY - CAKE AGENCY</div>
+          <div>&copy; PAPPYNEEDLES CULTURE</div>
+          <div>CRAFTED WITH AFRICAN HERITAGE</div>
         </div>
       </div>
     </footer>

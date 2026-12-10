@@ -1,7 +1,7 @@
 export interface ProductItem {
   id: number;
   title: string;
-  category: "mens" | "womens";
+  category: "mens" | "womens" | "goods";
   price: string;
   isNew?: boolean;
   isTrending?: boolean;
@@ -25,11 +25,11 @@ export const allProducts: ProductItem[] = [
     isNew: true,
     isTrending: true,
     images: [
-      "http://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_1e3nxp1e3nxp1e3n.png"
+      "/products/imoleayo-bomber-sunset-ember.png"
     ],
     description:
-      "The Imoleayo Bomber Jacket in Sunset Ember marries heritage West African artisan textiles with contemporary streetwear outerwear. Tailored with structured ribbed trims and a vibrant sunset palette, this statement piece transitions effortlessly across seasons.",
-    material: "Hand-Dyed Cotton & Silk Blend with Satin Interior Lining",
+      "The Imoleayo Bomber Jacket in Sunset Ember marries heritage West African Aso Ofi textiles with contemporary streetwear outerwear. Tailored with structured ribbed trims and a vibrant sunset palette, this statement piece transitions effortlessly across seasons.",
+    material: "Aso Ofi & Silk Blend with Satin Interior Lining",
     fit: "Relaxed Bomber Silhouette with Dropped Shoulders",
     care: "Specialist dry clean only. Do not tumble dry.",
     sizes: ["S", "M", "L", "XL", "XXL"],
@@ -152,7 +152,7 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 8,
-    title: "ASO ALARABARA SAFARI JACKET ( MULTICOLOURED )",
+    title: "IMOLEAYO ALAARABARA SAFARI JACKET – MULTICOLOUR",
     category: "mens",
     price: "₦200",
     isNew: false,
@@ -162,17 +162,17 @@ export const allProducts: ProductItem[] = [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/DSCF4670.jpg-scaled.jpeg"
     ],
     description:
-      "Inspired by timeless expedition silhouettes, the Aso Alarabara Safari Jacket is an exquisite mosaic of multicoloured handwoven Aso-Oke textiles. Featuring four safari patch pockets and a cinched self-tie belt.",
-    material: "100% Authentic Handwoven Aso-Oke Cotton",
+      "Inspired by timeless expedition silhouettes, the Imoleayo Aso Alaarabara Safari Jacket is an exquisite mosaic of multicoloured handwoven Aso Ofi textiles. Featuring four safari patch pockets and a cinched self-tie belt.",
+    material: "100% Authentic Handwoven Aso Ofi",
     fit: "Relaxed Safari Cut with Adjustable Belt",
     care: "Specialist dry clean only.",
     sizes: ["XS", "S", "M", "L", "XL"],
-    colour: "Multicoloured Aso-Oke",
+    colour: "Multicoloured Aso Ofi",
     sku: "ASO-SAF-008",
   },
   {
     id: 9,
-    title: "4D CULTURE CO-ORD SET",
+    title: "Imoleayo Aso Ofi Co-ord Set",
     category: "womens",
     price: "₦80",
     isNew: false,
@@ -182,7 +182,7 @@ export const allProducts: ProductItem[] = [
       "https://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-15-at-6.32.56-PM.jpeg"
     ],
     description:
-      "The 4D Culture Co-ord Set delivers an effortless cohesive look with matching button-down shirt and relaxed shorts. Finished in lightweight breathable cotton with modern geometric patterns.",
+      "The Imoleayo Aso Ofi Co-ord Set brings modern geometric patterning to an effortless matching shirt and relaxed short. Crafted for understated occasions and easy everyday wear.",
     material: "100% Lightweight Summer Cotton",
     fit: "Relaxed Casual Co-ord",
     care: "Machine wash cold. Warm iron.",
@@ -212,8 +212,8 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 11,
-    title: "4D Culture Traveling Bag",
-    category: "mens",
+    title: "Temidayo Aso Ofi Travel Bag",
+    category: "goods",
     price: "₦100",
     isNew: false,
     isTrending: true,
@@ -221,8 +221,8 @@ export const allProducts: ProductItem[] = [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.19-PM-1.jpeg"
     ],
     description:
-      "Crafted for the modern wanderer. The 4D Culture Traveling Duffel features durable handwoven striped Aso-Oke textile reinforced with premium leather handles, dual-direction heavy brass zippers, and an adjustable shoulder strap.",
-    material: "Heavyweight Aso-Oke Canvas & Genuine Full-Grain Leather",
+      "Crafted for the modern traveller, this Temidayo duffel combines handwoven Aso Ofi textile with refined leather details, sturdy brass hardware, and a versatile adjustable strap.",
+    material: "Heavyweight Aso Ofi Canvas & Genuine Full-Grain Leather",
     fit: "Travel Utility Duffel (50cm x 28cm x 28cm)",
     care: "Spot clean canvas with gentle sponge. Leather conditioner on trim.",
     sizes: ["ONE SIZE"],
@@ -231,8 +231,8 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 12,
-    title: "4D Culture Fila",
-    category: "mens",
+    title: "Imoleayo Aso Ofi Fila",
+    category: "goods",
     price: "₦20",
     isNew: false,
     isTrending: true,
@@ -241,8 +241,8 @@ export const allProducts: ProductItem[] = [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.20-PM.jpeg"
     ],
     description:
-      "The signature 4D Culture Fila (Gobi/Aso-Oke Cap) provides the crowning touch to both formal native attire and contemporary streetwear. Handwoven with diagonal stripe detailing that can be folded to either side.",
-    material: "100% Handwoven Rigid Aso-Oke Cotton",
+      "The Imoleayo Fila offers a contemporary finishing touch to native and modern looks alike. Handwoven Aso Ofi forms a structured traditional silhouette with expressive diagonal striping.",
+    material: "100% Handwoven Rigid Aso Ofi",
     fit: "Traditional Yoruba Fila Shape",
     care: "Dry clean or gentle spot clean only.",
     sizes: ["S", "M", "L"],
@@ -251,8 +251,8 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 13,
-    title: "Aso oke embroidery agbada",
-    category: "mens",
+    title: "Royal Aso Ofi Embroidered Agbada",
+    category: "goods",
     price: "₦400",
     isNew: false,
     isTrending: true,
@@ -262,8 +262,8 @@ export const allProducts: ProductItem[] = [
       "https://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_5eo6d05eo6d05eo6.png"
     ],
     description:
-      "The pinnacle of ceremonial prestige. This 3-piece Agbada ensemble is handwoven from royal-grade Aso-Oke and adorned with lavish, dense silk thread embroidery across the chest and back. Includes matching Buba and Sokoto.",
-    material: "Royal-Grade Handwoven Aso-Oke with Metallic & Silk Threading",
+      "The pinnacle of ceremonial prestige. This 3-piece Agbada ensemble is handwoven from royal-grade Aso Ofi and adorned with lavish, dense silk thread embroidery across the chest and back. Includes matching Buba and Sokoto.",
+    material: "Royal-Grade Handwoven Aso Ofi with Metallic & Silk Threading",
     fit: "Majestic Flowing Agbada Cut",
     care: "Specialist ceremonial dry clean only. Store flat in garment bag.",
     sizes: ["S", "M", "L", "XL", "XXL"],

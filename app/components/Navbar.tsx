@@ -35,15 +35,18 @@ interface CategoryMenuData {
   featuredTitle?: string;
 }
 
-// Custom P&CO Brand Logo with distinct underline O
+// PappyNeedles brand mark
 export function PCoLogo({ className = "text-current" }: { className?: string }) {
   return (
-    <div className={`inline-flex items-center font-black tracking-[0.14em] text-[20px] select-none ${className}`}>
-      <span>P&amp;C</span>
-      <span className="inline-flex flex-col items-center justify-center ml-[2px] -mt-[1px]">
-        <span className="w-[8.5px] h-[8.5px] rounded-full border-[2.2px] border-current" />
-        <span className="w-[8.5px] h-[2px] bg-current mt-[1.5px]" />
-      </span>
+    <div className={`inline-flex items-center select-none ${className}`}>
+      <Image
+        src="/logo.png"
+        alt="PappyNeedles"
+        width={388}
+        height={388}
+        priority
+        className={`h-50 w-102 object-contain ${className.includes("text-white") ? "brightness-0 invert" : "brightness-0"}`}
+      />
     </div>
   );
 }
@@ -191,10 +194,10 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Center: P&CO Brand Logo */}
+        {/* Center: PappyNeedles brand logo */}
         <div className="absolute left-1/2 -translate-x-1/2 flex items-center justify-center">
-          <Link href="/" aria-label="P&CO Home">
-            <PCoLogo className="text-white transition-colors" />
+          <Link href="/" aria-label="PappyNeedles Culture home">
+            <PCoLogo className="text-black transition-colors" />
           </Link>
         </div>
 
@@ -305,7 +308,7 @@ export default function Navbar() {
                       {catData && (
                         <div className="pl-2.5 space-y-2.5 pb-2 pt-1 border-l-2 border-stone-200">
                           <Link
-                            href="#all"
+                            href={cat === "SALE" ? "#sale" : `/category/${cat.toLowerCase()}`}
                             onClick={() => setMobileMenuOpen(false)}
                             className="block text-[11px] font-extrabold tracking-[0.14em] text-[#8f6f4d] uppercase hover:underline"
                           >
@@ -522,7 +525,7 @@ export default function Navbar() {
             <div className="space-y-4">
               {/* Main ALL Category Link */}
               <Link
-                href="#all"
+                href={activeMenu && activeMenu !== "SALE" ? `/category/${activeMenu.toLowerCase()}` : "#sale"}
                 className="block text-[11px] font-extrabold tracking-[0.18em] text-black uppercase hover:text-[#8f6f4d] transition-colors"
               >
                 {currentCategory.allTitle}
