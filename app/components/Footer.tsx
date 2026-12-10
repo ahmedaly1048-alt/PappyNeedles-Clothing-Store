@@ -165,28 +165,36 @@ export default function Footer() {
               </span>
               <div className="grid grid-cols-2 gap-x-6 gap-y-3 text-[11px] font-bold tracking-[0.16em] uppercase font-mono">
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/pappyneedles_culture?cnvx=MTk0amkxOXV3aW5ocw%3D%3D&utm_source=qr"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-[#c28b5b] transition-colors"
                 >
                   INSTAGRAM
                 </a>
                 <a
-                  href="https://tiktok.com"
+                  href="https://www.tiktok.com/@pappy_needles?_r=1&_t=ZS-9C77sPQENuO"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-[#c28b5b] transition-colors"
                 >
                   TIKTOK
                 </a>
                 <a
-                  href="https://youtube.com"
+                  href="https://youtube.com/@pappyneedlesculture?si=FFS_y47uIKKI5Qbm"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-[#c28b5b] transition-colors"
                 >
                   YOUTUBE
+                </a>
+                <a
+                  href="https://www.facebook.com/share/1F8d9X3TWR/?mibextid=wwXIfr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#c28b5b] transition-colors"
+                >
+                  FACEBOOK
                 </a>
                 <Link href="#store" className="hover:text-[#c28b5b] transition-colors">
                   FLAGSHIP STORE
@@ -204,12 +212,11 @@ export default function Footer() {
               <div className="space-y-3 text-[11px] font-mono tracking-[0.14em] uppercase text-stone-300">
                 <div>
                   <p className="text-white font-bold">PAPPYNEEDLES CULTURE</p>
-                  <p>LAGOS, NIGERIA</p>
+                  <p>IBADAN, NIGERIA</p>
                 </div>
                 <div className="text-stone-400 space-y-0.5 text-[10.5px]">
-                  <p>MON-FRI: 11-7</p>
-                  <p>SAT: 10-7</p>
-                  <p>SUN: 11-5:30</p>
+                  <p>MON-SAT: 8-9</p>
+                  <p>SUN: 11-6</p>
                 </div>
               </div>
             </div>

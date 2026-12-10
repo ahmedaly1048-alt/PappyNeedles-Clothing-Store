@@ -15,19 +15,19 @@ interface LookbookArticle {
 const articles: LookbookArticle[] = [
   {
     id: 1,
-    title: "PAPPYNEEDLES CULTURE CAMPAIGN",
+    title: "TEMIDAYO — MINE IS JOY",
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/03/IMG-20260301-WA0059.jpg",
-    href: "#4d-culture-campaign",
+    href: "/category/mens#temidayo-story",
     description:
-      "A contemporary portrait of African identity. This collection brings expressive silhouettes, thoughtful colour, and handwoven Aso Ofi details together in timeless pieces designed for everyday modern living.",
+      "The continuation of Imoleayo — The Light of Joy. Temidayo celebrates the resilience, sacrifice, and courage behind the journey from struggle to success, and the joy that follows.",
   },
   {
     id: 2,
-    title: "ASO-OKE CRAFTSMANSHIP",
+    title: "ASO ALÁRÀBARÀ — MANY COLOURS",
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA0022.jpg",
-    href: "#aso-oke-craftsmanship",
+    href: "/category/mens#aso-alarabara-story",
     description:
-      "Rooted in generations of Yoruba weaving, this collection honours the rhythm and texture of Aso Ofi. Traditional patterns are translated into refined unisex forms with a distinctly modern point of view.",
+      "Inspired by Joseph’s coat of many colours, this collection reimagines a story of identity, distinction, faith, and enduring light through African textiles and craftsmanship.",
   },
   {
     id: 3,

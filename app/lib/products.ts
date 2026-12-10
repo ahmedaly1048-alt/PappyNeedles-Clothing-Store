@@ -19,13 +19,17 @@ export interface ProductItem {
 export const allProducts: ProductItem[] = [
   {
     id: 1,
-    title: "IMOLEAYO BOMBER JACKET – SUNSET EMBER",
+    title: "IMOLEAYO BOMBER JACKET",
     category: "mens",
-    price: "₦200",
+    price: "₦150000",
     isNew: true,
     isTrending: true,
     images: [
-      "/products/imoleayo-bomber-sunset-ember.png"
+      "/product1.jfif",
+      "/product2.jfif",
+      "/product3.jfif",
+      "/product4.jfif",
+      "/product5.jfif",
     ],
     description:
       "The Imoleayo Bomber Jacket in Sunset Ember marries heritage West African Aso Ofi textiles with contemporary streetwear outerwear. Tailored with structured ribbed trims and a vibrant sunset palette, this statement piece transitions effortlessly across seasons.",
@@ -59,7 +63,7 @@ export const allProducts: ProductItem[] = [
     id: 3,
     title: "IMOLEAYO SUIT – CLASSIC WEAVE",
     category: "mens",
-    price: "₦200",
+    price: "₦150000",
     isNew: true,
     isTrending: false,
     images: [
@@ -97,7 +101,7 @@ export const allProducts: ProductItem[] = [
     id: 5,
     title: "IMOLEAYO PANTS – CLASSIC WEAVE",
     category: "mens",
-    price: "₦70",
+    price: "₦100000",
     isNew: true,
     isTrending: false,
     images: [
@@ -116,14 +120,14 @@ export const allProducts: ProductItem[] = [
     id: 6,
     title: "TEMIDAYO CARGO PANT",
     category: "mens",
-    price: "₦100",
+    price: "₦100000",
     isNew: true,
     isTrending: true,
     images: [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-15-at-9.43.13-AM.jpeg"
     ],
     description:
-      "High-waisted utility meets heritage detail. The Temidayo Cargo Pant features gusseted bellow pockets, adjustable toggle ankles, and reinforced stitching throughout for a rugged yet elevated daily uniform.",
+      "Temidayo means “Mine Is Joy” and continues the story of Imoleayo — The Light of Joy. This collection honours the resilience, sacrifice, and courage it takes to move from humble beginnings through struggle to success. The cargo pant pairs that story with considered utility: gusseted pockets, adjustable ankles, and reinforced stitching.",
     material: "Heavyweight Cotton Drill with Adire Utility Accents",
     fit: "High-Rise Wide Leg with Taper Option",
     care: "Machine wash cold inside out. Hang dry.",
@@ -135,14 +139,14 @@ export const allProducts: ProductItem[] = [
     id: 7,
     title: "TEMIDAYO JACKET",
     category: "mens",
-    price: "₦200",
+    price: "₦200000",
     isNew: false,
     isTrending: true,
     images: [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_awan4lawan4lawan.png"
     ],
     description:
-      "A structured outer layer showcasing contrast panels and architectural lines. The Temidayo Jacket delivers warmth and distinct presence with a heavy metal zipper and storm flap.",
+      "Temidayo means “Mine Is Joy”: the joy that follows a journey shaped by struggle, sacrifice, and perseverance. This structured jacket celebrates the courage behind every breakthrough, with expressive contrast panels, a heavy metal zipper, and a storm flap.",
     material: "Woven Heritage Cotton & Brushed Twill",
     fit: "Boxy Workwear Cut",
     care: "Professional dry clean only.",
@@ -152,9 +156,9 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 8,
-    title: "IMOLEAYO ALAARABARA SAFARI JACKET – MULTICOLOUR",
+    title: "ASO ALÁRÀBARÀ JACKET",
     category: "mens",
-    price: "₦200",
+    price: "₦200000",
     isNew: false,
     isTrending: true,
     images: [
@@ -162,7 +166,7 @@ export const allProducts: ProductItem[] = [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/DSCF4670.jpg-scaled.jpeg"
     ],
     description:
-      "Inspired by timeless expedition silhouettes, the Imoleayo Aso Alaarabara Safari Jacket is an exquisite mosaic of multicoloured handwoven Aso Ofi textiles. Featuring four safari patch pockets and a cinched self-tie belt.",
+      "Aso Aláràbarà — “The Coat of Many Colours” — draws inspiration from the story of Joseph. Its multicoloured Aso Ofi and considered craftsmanship celebrate identity, uniqueness, faith, and the enduring light within every African.",
     material: "100% Authentic Handwoven Aso Ofi",
     fit: "Relaxed Safari Cut with Adjustable Belt",
     care: "Specialist dry clean only.",
@@ -174,7 +178,7 @@ export const allProducts: ProductItem[] = [
     id: 9,
     title: "Imoleayo Aso Ofi Co-ord Set",
     category: "womens",
-    price: "₦80",
+    price: "₦100000",
     isNew: false,
     isTrending: true,
     images: [
@@ -194,7 +198,7 @@ export const allProducts: ProductItem[] = [
     id: 10,
     title: "Imoleayo Adire Ruffle Crop Set",
     category: "womens",
-    price: "₦70",
+    price: "₦80000",
     isNew: true,
     isTrending: true,
     images: [
@@ -212,16 +216,16 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 11,
-    title: "Temidayo Aso Ofi Travel Bag",
+    title: "4D Culture Aso Ofi Duffle Bag",
     category: "goods",
-    price: "₦100",
+    price: "₦80000",
     isNew: false,
     isTrending: true,
     images: [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.19-PM-1.jpeg"
     ],
     description:
-      "Crafted for the modern traveller, this Temidayo duffel combines handwoven Aso Ofi textile with refined leather details, sturdy brass hardware, and a versatile adjustable strap.",
+      "Crafted for the modern traveller, this 4D Culture duffel combines handwoven Aso Ofi textile with refined leather details, sturdy brass hardware, and a versatile adjustable strap.",
     material: "Heavyweight Aso Ofi Canvas & Genuine Full-Grain Leather",
     fit: "Travel Utility Duffel (50cm x 28cm x 28cm)",
     care: "Spot clean canvas with gentle sponge. Leather conditioner on trim.",
@@ -231,9 +235,9 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 12,
-    title: "Imoleayo Aso Ofi Fila",
+    title: "4D Culture Aso Ofi Fila",
     category: "goods",
-    price: "₦20",
+    price: "₦30000",
     isNew: false,
     isTrending: true,
     images: [
@@ -241,7 +245,7 @@ export const allProducts: ProductItem[] = [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.20-PM.jpeg"
     ],
     description:
-      "The Imoleayo Fila offers a contemporary finishing touch to native and modern looks alike. Handwoven Aso Ofi forms a structured traditional silhouette with expressive diagonal striping.",
+      "The 4D Culture Fila offers a contemporary finishing touch to native and modern looks alike. Handwoven Aso Ofi forms a structured traditional silhouette with expressive diagonal striping.",
     material: "100% Handwoven Rigid Aso Ofi",
     fit: "Traditional Yoruba Fila Shape",
     care: "Dry clean or gentle spot clean only.",
@@ -251,9 +255,9 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 13,
-    title: "Royal Aso Ofi Embroidered Agbada",
+    title: "Royal Damask Embroidery Agbada",
     category: "goods",
-    price: "₦400",
+    price: "₦400000",
     isNew: false,
     isTrending: true,
     images: [

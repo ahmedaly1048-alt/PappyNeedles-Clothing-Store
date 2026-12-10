@@ -17,7 +17,7 @@ const convertPrice = (price: string | number): number => {
 
 const formatPrice = (price: string | number): string =>
   `₦${convertPrice(price).toLocaleString("en-NG", {
-    minimumFractionDigits: 2,
+    minimumFractionDigits: 0,
     maximumFractionDigits: 2,
   })}`;
 

@@ -40,9 +40,9 @@ const INITIAL_CART_ITEMS: CartItem[] = [
   {
     id: "1-M",
     productId: 1,
-    title: "IMOLEAYO BOMBER JACKET – SUNSET EMBER",
-    price: 200.0,
-    image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_1e3nxp1e3nxp1e3n.png",
+    title: "IMOLEAYO BOMBER JACKET",
+    price: 150000.0,
+    image: "/product1.jfif",
     size: "M",
     style: "STANDARD",
     quantity: 1,
