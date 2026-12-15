@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Navigation, Pagination } from "swiper/modules";
+import { Navigation, Pagination } from "swiper/modules";
 
 // Swiper core styles
 import "swiper/css";
@@ -24,7 +24,7 @@ interface SlideItem {
 const slidesData: SlideItem[] = [
   {
     id: 1,
-    image: "/carousel/slider1.jpg",
+    image: "/hero1.jpeg",
     title: "PAPPYNEEDLES 2026",
     buttons: [
       { label: "SHOP MEN'S", href: "#mens" },
@@ -33,35 +33,8 @@ const slidesData: SlideItem[] = [
   },
   {
     id: 2,
-    image: "/carousel/slider2.jpg",
+    image: "/hero2.jpeg",
     title: "THE ADIRE EDIT",
-    buttons: [
-      { label: "SHOP MEN'S", href: "#mens" },
-      { label: "SHOP WOMEN'S", href: "#womens" },
-    ],
-  },
-  {
-    id: 3,
-    image: "/carousel/slider3.jpg",
-    title: "NEW CULTURE ARRIVALS",
-    buttons: [
-      { label: "SHOP MEN'S", href: "#mens" },
-      { label: "SHOP WOMEN'S", href: "#womens" },
-    ],
-  },
-  {
-    id: 4,
-    image: "/carousel/slider1.jpg",
-    title: "ASO-OKE HERITAGE",
-    buttons: [
-      { label: "SHOP MEN'S", href: "#mens" },
-      { label: "SHOP WOMEN'S", href: "#womens" },
-    ],
-  },
-  {
-    id: 5,
-    image: "/carousel/slider2.jpg",
-    title: "CONTEMPORARY AFRICA",
     buttons: [
       { label: "SHOP MEN'S", href: "#mens" },
       { label: "SHOP WOMEN'S", href: "#womens" },

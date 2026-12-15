@@ -44,7 +44,7 @@ export const allProducts: ProductItem[] = [
     id: 2,
     title: "IMOLEAYO SUIT – BOLD STRIPE",
     category: "mens",
-    price: "₦200",
+    price: "₦150000",
     isNew: true,
     isTrending: true,
     images: [
@@ -82,7 +82,7 @@ export const allProducts: ProductItem[] = [
     id: 4,
     title: "IMOLEAYO ADIRE SHIRT – SUN PATTERN",
     category: "mens",
-    price: "₦70",
+    price: "₦50000",
     isNew: true,
     isTrending: true,
     images: [
