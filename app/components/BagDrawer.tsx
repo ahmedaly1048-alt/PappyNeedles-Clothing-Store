@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { X, ShoppingBag, Bookmark } from "lucide-react";
@@ -25,7 +25,44 @@ export default function BagDrawer() {
     qualifiesForFreeDelivery,
   } = useCart();
 
+  const [checkoutEmail, setCheckoutEmail] = useState("");
+  const [checkoutError, setCheckoutError] = useState("");
+  const [isCheckingOut, setIsCheckingOut] = useState(false);
   const deliveryProgress = Math.min(100, (subtotal / freeDeliveryThreshold) * 100);
+
+  const handleCheckout = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setCheckoutError("");
+    setIsCheckingOut(true);
+
+    try {
+      const response = await fetch("/api/paystack/initialize", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: checkoutEmail,
+          items: items.map(({ productId, size, quantity }) => ({
+            productId,
+            size,
+            quantity,
+          })),
+        }),
+      });
+      const result: { authorizationUrl?: string; error?: string } = await response.json();
+
+      if (!response.ok || !result.authorizationUrl) {
+        throw new Error(result.error || "Unable to start checkout. Please try again.");
+      }
+
+      closeCart();
+      window.location.assign(result.authorizationUrl);
+    } catch (error) {
+      setCheckoutError(
+        error instanceof Error ? error.message : "Unable to start checkout. Please try again."
+      );
+      setIsCheckingOut(false);
+    }
+  };
 
   return (
     <div
@@ -290,7 +327,7 @@ export default function BagDrawer() {
 
         {/* ─── Bottom Footer & Checkout CTA ─── */}
         {activeTab === "bag" && items.length > 0 && (
-          <div className="border-t border-black/10 p-6 bg-white space-y-3">
+          <form onSubmit={handleCheckout} className="border-t border-black/10 p-6 bg-white space-y-3">
             <div className="flex items-center justify-between text-xs font-bold tracking-[0.14em] uppercase text-black">
               <span>SUBTOTAL</span>
               <span>{formatPrice(subtotal)}</span>
@@ -298,13 +335,30 @@ export default function BagDrawer() {
             <p className="text-[10.5px] text-stone-500 uppercase tracking-wider text-center">
               Shipping &amp; taxes calculated at checkout
             </p>
+            <label htmlFor="checkout-email" className="block text-[10px] font-bold tracking-wider uppercase">
+              Email for your receipt
+            </label>
+            <input
+              id="checkout-email"
+              type="email"
+              autoComplete="email"
+              required
+              value={checkoutEmail}
+              onChange={(event) => setCheckoutEmail(event.target.value)}
+              placeholder="you@example.com"
+              className="w-full border border-stone-300 px-3 py-2.5 text-sm outline-none focus:border-black"
+            />
+            {checkoutError && (
+              <p role="alert" className="text-xs text-red-700">{checkoutError}</p>
+            )}
             <button
-              type="button"
-              className="w-full bg-black hover:bg-[#1a1a1a] text-white py-3.5 px-4 text-xs font-black tracking-[0.18em] uppercase transition-colors cursor-pointer shadow-xs active:scale-[0.99]"
+              type="submit"
+              disabled={isCheckingOut}
+              className="w-full bg-black hover:bg-[#1a1a1a] disabled:opacity-60 text-white py-3.5 px-4 text-xs font-black tracking-[0.18em] uppercase transition-colors cursor-pointer shadow-xs active:scale-[0.99]"
             >
-              CHECKOUT • {formatPrice(subtotal)}
+              {isCheckingOut ? "CONNECTING TO PAYSTACK…" : `PAY WITH PAYSTACK • ${formatPrice(subtotal)}`}
             </button>
-          </div>
+          </form>
         )}
       </aside>
     </div>

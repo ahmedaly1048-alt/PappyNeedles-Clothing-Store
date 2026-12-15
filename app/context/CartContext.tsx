@@ -1,6 +1,6 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, { createContext, useCallback, useContext, useState, useEffect } from "react";
 
 export interface CartItem {
   id: string | number;
@@ -26,6 +26,7 @@ interface CartContextType {
   addToCart: (item: Omit<CartItem, "quantity"> & { quantity?: number }) => void;
   updateQuantity: (id: string | number, quantity: number) => void;
   removeFromCart: (id: string | number) => void;
+  clearCart: () => void;
   toggleSaveItem: (id: string | number) => void;
   moveToCart: (id: string | number) => void;
   cartCount: number;
@@ -108,6 +109,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     setItems((prevItems) => prevItems.filter((item) => item.id !== id));
   };
 
+  const clearCart = useCallback(() => setItems([]), []);
+
   const toggleSaveItem = (id: string | number) => {
     setItems((prevItems) => {
       const targetItem = prevItems.find((item) => item.id === id);
@@ -179,6 +182,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         addToCart,
         updateQuantity,
         removeFromCart,
+        clearCart,
         toggleSaveItem,
         moveToCart,
         cartCount,

@@ -15,7 +15,7 @@ import "swiper/css/navigation";
 import { allProducts, type ProductItem } from "../lib/products";
 import { useCurrency } from "../context/CurrencyContext";
 
-const trendingData: ProductItem[] = [1, 9, 10, 11, 12]
+const trendingData: ProductItem[] = [1, 9, 10, 11, 12, 14, 15, 16]
   .map((id) => allProducts.find((p) => p.id === id)!)
   .filter(Boolean);
 
