@@ -84,9 +84,9 @@ export default function HeroSlide() {
 
             {/* Slide Text Content & CTA Buttons */}
             <div className="absolute inset-0 z-20 flex flex-col justify-end p-8 md:p-14 lg:p-20 pointer-events-none">
-              <div className="space-y-4 max-w-2xl">
+              <div className="space-y-4 max-w-3xl">
                 {/* Title */}
-                <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-7xl font-extrabold tracking-tight text-white uppercase drop-shadow-sm font-sans">
+                <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[96px] font-black tracking-tight text-white uppercase drop-shadow-md font-sans leading-[0.95]">
                   {slide.title}
                 </h2>
 
@@ -96,7 +96,7 @@ export default function HeroSlide() {
                     <Link
                       key={btnIdx}
                       href={btn.href}
-                      className="inline-block bg-white text-black text-[11px] sm:text-xs font-bold tracking-[0.18em] uppercase px-3 py-2.5 rounded-[4px] shadow-sm hover:bg-stone-200 transition-colors"
+                      className="inline-block bg-white text-black text-[11px] sm:text-xs lg:text-sm font-black tracking-[0.18em] uppercase px-3 py-2.5 lg:px-5 lg:py-3.5 rounded-[4px] shadow-sm hover:bg-stone-200 transition-colors"
                     >
                       {btn.label}
                     </Link>

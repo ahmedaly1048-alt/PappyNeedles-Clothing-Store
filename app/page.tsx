@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import HeroSlide from "./components/HeroSlide";
+import FounderStory from "./components/FounderStory";
 import NewArrivals from "./components/NewArrivals";
 import TrustFeatures from "./components/TrustFeatures";
 import NatureReserve from "./components/NatureReserve";
@@ -13,6 +14,7 @@ export default function Home() {
     <main className="relative w-full min-h-screen bg-black">
       <Navbar />
       <HeroSlide />
+      <FounderStory />
       <NewArrivals />
       <TrustFeatures />
       <NatureReserve />

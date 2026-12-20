@@ -29,7 +29,7 @@ const features: FeatureItem[] = [
   {
     id: 3,
     title: "FREE WORLDWIDE DELIVERY",
-    description: "Free worldwide delivery on all orders over ₦100",
+    description: "Free worldwide delivery on all orders over ₦1,000,000",
   },
   {
     id: 4,
@@ -77,7 +77,7 @@ export default function TrustFeatures() {
                 {/* Description */}
                 <p className="font-mono text-xs sm:text-sm text-stone-800 leading-relaxed max-w-[260px]">
                   {item.id === 3
-                    ? `Free worldwide delivery on all orders over ${formatPrice(100)}`
+                        ? `Free worldwide delivery on all orders over ${formatPrice(1000000)}`
                     : item.description}
                 </p>
 
@@ -126,7 +126,7 @@ export default function TrustFeatures() {
             {/* Description */}
             <p className="font-mono text-xs md:text-sm text-stone-700 leading-relaxed max-w-[270px] my-4">
               {item.id === 3
-                ? `Free worldwide delivery on all orders over ${formatPrice(100)}`
+                ? `Free worldwide delivery on all orders over ${formatPrice(1000000)}`
                 : item.description}
             </p>
 

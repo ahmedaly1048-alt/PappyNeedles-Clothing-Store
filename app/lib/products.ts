@@ -282,8 +282,6 @@ export const allProducts: ProductItem[] = [
     isNew: true,
     isTrending: true,
     images: [
-      "/newp6.jpeg",
-      "/newp8.jpeg",
       "/newp9.jpeg",
     ],
     description:
@@ -303,9 +301,7 @@ export const allProducts: ProductItem[] = [
     isNew: true,
     isTrending: true,
     images: [
-      "/newp3.jpeg",
       "/newp4.jpeg",
-      "/newp5.jpeg",
     ],
     description:
       "A statement 4DCulture purse finished in richly woven stripes and accented with polished hardware.",
@@ -325,8 +321,6 @@ export const allProducts: ProductItem[] = [
     isTrending: true,
     images: [
       "/newp1.jpeg",
-      "/newp2.jpeg",
-      "/newp7.jpeg",
     ],
     description:
       "The 4DCulture Totebag is designed for effortless everyday use, featuring bold heritage stripes and comfortable carry handles.",
