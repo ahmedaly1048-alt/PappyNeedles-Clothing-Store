@@ -11,6 +11,7 @@ import { Navigation } from "swiper/modules";
 import "swiper/css";
 import { useCart } from "../../context/CartContext";
 import { useCurrency } from "../../context/CurrencyContext";
+import Footer from "../../components/Footer";
 
 export default function ProductDetailPage({
   params,
@@ -382,16 +383,25 @@ export default function ProductDetailPage({
             <div className="border-t border-black/15 pt-5 grid grid-cols-2 gap-3">
               {[
                 { icon: "🚚", label: "FREE WORLDWIDE DELIVERY" },
-                { icon: "↩", label: "30 DAY RETURNS" },
+                { icon: "↩", label: "14 DAY RETURNS", href: "/returns" },
                 { icon: "✦", label: "15% OFF YOUR FIRST ORDER" },
                 { icon: "✔", label: "EASY EXCHANGES" },
               ].map((item) => (
-                <div key={item.label} className="flex items-start gap-2">
-                  <span className="text-sm">{item.icon}</span>
-                  <span className="text-[9.5px] font-mono font-bold tracking-[0.12em] uppercase text-stone-700 leading-tight">
-                    {item.label}
-                  </span>
-                </div>
+                item.href ? (
+                  <Link key={item.label} href={item.href} className="flex items-start gap-2 hover:text-[#8f6f4d]">
+                    <span className="text-sm">{item.icon}</span>
+                    <span className="text-[9.5px] font-mono font-bold tracking-[0.12em] uppercase text-stone-700 leading-tight">
+                      {item.label}
+                    </span>
+                  </Link>
+                ) : (
+                  <div key={item.label} className="flex items-start gap-2">
+                    <span className="text-sm">{item.icon}</span>
+                    <span className="text-[9.5px] font-mono font-bold tracking-[0.12em] uppercase text-stone-700 leading-tight">
+                      {item.label}
+                    </span>
+                  </div>
+                )
               ))}
             </div>
           </div>
@@ -449,6 +459,7 @@ export default function ProductDetailPage({
           ← CONTINUE SHOPPING
         </Link>
       </div>
+      <Footer />
     </div>
   );
 }

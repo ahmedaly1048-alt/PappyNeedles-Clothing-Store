@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
 import { Autoplay } from "swiper/modules";
+import Link from "next/link";
 import { useCurrency } from "../context/CurrencyContext";
 
 // Swiper styles
@@ -33,9 +34,9 @@ const features: FeatureItem[] = [
   },
   {
     id: 4,
-    title: "30 DAY RETURNS",
+    title: "14 DAY RETURNS",
     description:
-      "Orders are eligible for returns within 30 days of dispatch from our UK warehouse",
+      "Orders are eligible for return requests within 14 days of delivery",
   },
 ];
 
@@ -82,13 +83,23 @@ export default function TrustFeatures() {
                 </p>
 
                 {/* Information Circle Icon */}
-                <button
-                  type="button"
-                  aria-label={`More details on ${item.title}`}
-                  className="w-5 h-5 rounded-full border border-black/80 flex items-center justify-center text-black/80 hover:text-black hover:border-black transition-colors cursor-pointer mt-1"
-                >
-                  <span className="font-mono text-[11px] leading-none">i</span>
-                </button>
+                {item.id === 4 ? (
+                  <Link
+                    href="/returns"
+                    aria-label={`Read the returns and refund policy`}
+                    className="mt-1 flex h-5 w-5 items-center justify-center rounded-full border border-black/80 text-black/80 hover:border-black hover:text-black transition-colors"
+                  >
+                    <span className="font-mono text-[11px] leading-none">i</span>
+                  </Link>
+                ) : (
+                  <button
+                    type="button"
+                    aria-label={`More details on ${item.title}`}
+                    className="mt-1 flex h-5 w-5 items-center justify-center rounded-full border border-black/80 text-black/80 hover:border-black hover:text-black transition-colors cursor-pointer"
+                  >
+                    <span className="font-mono text-[11px] leading-none">i</span>
+                  </button>
+                )}
               </div>
             </SwiperSlide>
           ))}
@@ -131,13 +142,23 @@ export default function TrustFeatures() {
             </p>
 
             {/* Information Circle Icon */}
-            <button
-              type="button"
-              aria-label={`More details on ${item.title}`}
-              className="w-5 h-5 rounded-full border border-black/60 flex items-center justify-center text-stone-600 hover:text-black hover:border-black transition-colors cursor-pointer"
-            >
-              <span className="font-mono text-[11px] leading-none">i</span>
-            </button>
+            {item.id === 4 ? (
+              <Link
+                href="/returns"
+                aria-label="Read the returns and refund policy"
+                className="flex h-5 w-5 items-center justify-center rounded-full border border-black/60 text-stone-600 hover:border-black hover:text-black transition-colors"
+              >
+                <span className="font-mono text-[11px] leading-none">i</span>
+              </Link>
+            ) : (
+              <button
+                type="button"
+                aria-label={`More details on ${item.title}`}
+                className="flex h-5 w-5 items-center justify-center rounded-full border border-black/60 text-stone-600 hover:border-black hover:text-black transition-colors cursor-pointer"
+              >
+                <span className="font-mono text-[11px] leading-none">i</span>
+              </button>
+            )}
           </div>
         ))}
       </div>

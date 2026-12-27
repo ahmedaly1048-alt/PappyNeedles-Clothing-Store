@@ -116,9 +116,14 @@ export default function Footer() {
               {/* 3 Columns of sub-links */}
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 flex-1 text-[11px] font-bold tracking-[0.16em] uppercase font-mono">
                 <div className="space-y-3">
-                  <Link href="#rewards" className="block hover:text-[#c28b5b] transition-colors">
+                  <a
+                    href="https://pforportfolio-ten.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block hover:text-[#c28b5b] transition-colors"
+                  >
                     REWARDS
-                  </Link>
+                  </a>
                   <Link href="#account" className="block hover:text-[#c28b5b] transition-colors">
                     ACCOUNT
                   </Link>
@@ -134,18 +139,23 @@ export default function Footer() {
                   <Link href="#reviews" className="block hover:text-[#c28b5b] transition-colors">
                     REVIEWS
                   </Link>
-                  <Link href="#returns" className="block hover:text-[#c28b5b] transition-colors">
-                    RETURNS POLICY
+                  <Link href="/returns" className="block hover:text-[#c28b5b] transition-colors">
+                    RETURNS &amp; REFUND POLICY
                   </Link>
-                  <Link href="#portal" className="block hover:text-[#c28b5b] transition-colors">
+                  <Link href="/returns" className="block hover:text-[#c28b5b] transition-colors">
                     RETURNS PORTAL
                   </Link>
                 </div>
 
                 <div className="space-y-3">
-                  <Link href="#contact" className="block hover:text-[#c28b5b] transition-colors">
+                  <a
+                    href="https://wa.me/2348166633664"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block hover:text-[#c28b5b] transition-colors"
+                  >
                     CONTACT
-                  </Link>
+                  </a>
                   <Link href="#careers" className="block hover:text-[#c28b5b] transition-colors">
                     CAREERS
                   </Link>

@@ -174,21 +174,21 @@ export default function Navbar() {
       onMouseLeave={() => setActiveMenu(null)}
     >
       {/* ================= MOBILE HEADER (matches screenshot) ================= */}
-      <nav className="flex md:hidden items-center justify-between px-5 py-4 w-full bg-transparent text-white">
+      <nav className="flex md:hidden items-center justify-between px-5 py-4 w-full bg-white text-black border-b border-black/20">
         {/* Left: Hamburger & Search */}
         <div className="flex items-center gap-4">
           <button
             type="button"
             aria-label="Open menu"
             onClick={() => setMobileMenuOpen(true)}
-            className="text-white hover:text-[#c28b5b] transition-colors p-1 -ml-1 cursor-pointer"
+            className="text-black hover:text-[#8f6f4d] transition-colors p-1 -ml-1 cursor-pointer"
           >
             <Menu size={24} strokeWidth={1.5} />
           </button>
           <button
             type="button"
             aria-label="Search"
-            className="text-white hover:text-[#c28b5b] transition-colors p-1 cursor-pointer"
+            className="text-black hover:text-[#8f6f4d] transition-colors p-1 cursor-pointer"
           >
             <Search size={22} strokeWidth={1.5} />
           </button>
@@ -206,7 +206,7 @@ export default function Navbar() {
           <button
             type="button"
             aria-label="Account"
-            className="text-white hover:text-[#c28b5b] transition-colors p-1 cursor-pointer"
+            className="text-black hover:text-[#8f6f4d] transition-colors p-1 cursor-pointer"
           >
             <UserRound size={22} strokeWidth={1.5} />
           </button>
@@ -219,7 +219,7 @@ export default function Navbar() {
             <ShoppingBag
               size={22}
               strokeWidth={1.5}
-              className="text-white group-hover:text-[#c28b5b] transition-colors"
+              className="text-black group-hover:text-[#8f6f4d] transition-colors"
             />
             {cartCount > 0 && (
               <span className="absolute -top-1 -right-1.5 flex h-[18px] w-[18px] items-center justify-center rounded-full bg-[#a27b53] text-[10.5px] font-bold text-white shadow-xs">
@@ -359,13 +359,15 @@ export default function Navbar() {
               >
                 BRAND
               </Link>
-              <Link
-                href="#rewards"
+              <a
+                href="https://pforportfolio-ten.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
                 className="block text-xs font-black tracking-[0.16em] uppercase text-black hover:text-[#8f6f4d] transition-colors"
               >
                 REWARDS
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -399,10 +401,7 @@ export default function Navbar() {
 
       {/* ================= DESKTOP NAVBAR ================= */}
       <nav
-        className={`hidden md:block w-full transition-colors duration-200 ${isMenuOpen
-          ? "bg-white text-black border-b border-stone-200 shadow-xs"
-          : "bg-transparent text-white"
-          }`}
+        className="hidden md:block w-full bg-white text-black border-b border-black/20 transition-colors duration-200"
       >
         <div className="flex items-center justify-between px-8 py-5">
           {/* Left Menu */}
@@ -458,13 +457,15 @@ export default function Navbar() {
               >
                 BRAND
               </Link>
-              <Link
-                href="#rewards"
+              <a
+                href="https://pforportfolio-ten.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 onMouseEnter={() => setActiveMenu(null)}
                 className="transition-colors uppercase border-b border-transparent hover:border-[#8f6f4d] hover:text-[#8f6f4d]"
               >
                 REWARDS
-              </Link>
+              </a>
             </div>
 
             <div className="flex items-center gap-4">
