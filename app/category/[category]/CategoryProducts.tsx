@@ -11,10 +11,12 @@ type Filter = "ALL" | "NEW" | "TRENDING";
 
 export default function CategoryProducts({
   category,
+  initialFilter = "ALL",
 }: {
   category: "mens" | "womens" | "goods";
+  initialFilter?: Filter;
 }) {
-  const [filter, setFilter] = useState<Filter>("ALL");
+  const [filter, setFilter] = useState<Filter>(initialFilter);
   const { formatPrice } = useCurrency();
 
   const products = useMemo(() => {

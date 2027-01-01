@@ -15,6 +15,14 @@ interface LookbookArticle {
 const articles: LookbookArticle[] = [
   {
     id: 1,
+    title: "IMOLEAYO — THE LIGHT OF JOY",
+    image: "/products/imoleayo-bomber-sunset-ember.png",
+    href: "/collections/imoleayo",
+    description:
+      "A living autobiography rooted in Yoruba heritage, family, faith and the light that guides a creative journey. Aso-Oke and Adire meet contemporary silhouettes in a collection made to be felt.",
+  },
+  {
+    id: 2,
     title: "TEMIDAYO — MINE IS JOY",
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/03/IMG-20260301-WA0059.jpg",
     href: "/category/mens#temidayo-story",
@@ -22,7 +30,7 @@ const articles: LookbookArticle[] = [
       "The continuation of Imoleayo — The Light of Joy. Temidayo celebrates the resilience, sacrifice, and courage behind the journey from struggle to success, and the joy that follows.",
   },
   {
-    id: 2,
+    id: 3,
     title: "ASO ALÁRÀBARÀ — MANY COLOURS",
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA0022.jpg",
     href: "/category/mens#aso-alarabara-story",
@@ -30,10 +38,10 @@ const articles: LookbookArticle[] = [
       "Inspired by Joseph’s coat of many colours, this collection reimagines a story of identity, distinction, faith, and enduring light through African textiles and craftsmanship.",
   },
   {
-    id: 3,
+    id: 4,
     title: "ARTISAN WOVEN GOODS",
     image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA00731.jpg",
-    href: "#artisan-woven-goods",
+    href: "/category/goods",
     description:
       "From Adire-inspired dyes to carefully crafted accessories, every piece celebrates African artistry. Natural textures, sculptural details, and handcrafted finishes give each design a story of its own.",
   },
@@ -41,7 +49,7 @@ const articles: LookbookArticle[] = [
 
 export default function ViewLookbooks() {
   return (
-    <section className="w-full bg-white text-black border-t border-b border-black select-none">
+    <section id="lookbook" className="w-full scroll-mt-24 bg-white text-black border-t border-b border-black select-none">
       {/* Top Header Bar */}
       <div className="px-6 py-5 sm:py-6 flex items-center justify-between border-b border-black bg-white">
         <h2 className="text-sm sm:text-lg font-black tracking-[0.2em] uppercase text-black font-sans">
@@ -49,7 +57,7 @@ export default function ViewLookbooks() {
         </h2>
 
         <Link
-          href="#lookbook"
+          href="/collections/imoleayo"
           className="group inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-mono font-bold tracking-[0.14em] uppercase text-black hover:text-[#8f6f4d] transition-colors"
         >
           <span className="underline underline-offset-4">VIEW LOOKBOOK</span>
@@ -59,8 +67,8 @@ export default function ViewLookbooks() {
         </Link>
       </div>
 
-      {/* 3 Fixed Articles Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-black bg-white">
+      {/* Collection stories */}
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-black bg-white">
         {articles.map((item) => (
           <article
             key={item.id}

@@ -27,8 +27,8 @@ const slidesData: SlideItem[] = [
     image: "/hero1.jpeg",
     title: "PAPPYNEEDLES 2026",
     buttons: [
-      { label: "SHOP MEN'S", href: "#mens" },
-      { label: "SHOP WOMEN'S", href: "#womens" },
+      { label: "SHOP MEN'S", href: "/category/mens" },
+      { label: "SHOP WOMEN'S", href: "/category/womens" },
     ],
   },
   {
@@ -36,8 +36,8 @@ const slidesData: SlideItem[] = [
     image: "/hero2.jpeg",
     title: "THE ADIRE EDIT",
     buttons: [
-      { label: "SHOP MEN'S", href: "#mens" },
-      { label: "SHOP WOMEN'S", href: "#womens" },
+      { label: "SHOP MEN'S", href: "/category/mens" },
+      { label: "SHOP WOMEN'S", href: "/category/womens" },
     ],
   },
 ];

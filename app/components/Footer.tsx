@@ -1,21 +1,10 @@
 "use client";
 
-import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { PCoLogo } from "./Navbar";
 
 export default function Footer() {
-  const [interest, setInterest] = useState<"ALL" | "MENS" | "WOMENS">("ALL");
-  const [email, setEmail] = useState("");
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!email) return;
-    alert(`Thank you for subscribing, ${email}!`);
-    setEmail("");
-  };
-
   return (
     <footer className="relative w-full text-white bg-stone-950 overflow-hidden select-none border-t border-white/20">
       {/* Background Image with Dark Cinematic Overlay */}
@@ -49,15 +38,12 @@ export default function Footer() {
 
         {/* ================= 2. NEWSLETTER SIGN UP BAR ================= */}
         <div className="w-full border-b border-white/15 px-6 sm:px-10 py-5 lg:py-6 bg-black/40 backdrop-blur-xs">
-          <form
-            onSubmit={handleSubmit}
-            className="flex flex-col lg:flex-row lg:items-center justify-between gap-6"
-          >
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             {/* Left: Brand & Message */}
             <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 lg:border-r border-white/15 lg:pr-8">
               <PCoLogo className="text-white text-xl shrink-0" />
               <p className="text-[10.5px] sm:text-[11px] font-mono tracking-[0.14em] uppercase text-stone-300 max-w-[220px] leading-tight">
-                SIGN UP TO OUR NEWSLETTER FOR TAILORED OFFERS
+                NEWSLETTER SIGN-UP IS COMING SOON
               </p>
             </div>
 
@@ -67,14 +53,14 @@ export default function Footer() {
               {(["ALL", "MENS", "WOMENS"] as const).map((cat) => (
                 <label
                   key={cat}
-                  className="inline-flex items-center gap-2 cursor-pointer hover:text-white transition-colors"
+                  className="inline-flex items-center gap-2 text-stone-500"
                 >
                   <input
                     type="radio"
                     name="interest"
-                    checked={interest === cat}
-                    onChange={() => setInterest(cat)}
-                    className="w-3.5 h-3.5 rounded-none border border-white/50 bg-transparent text-white focus:ring-0 focus:outline-none cursor-pointer accent-[#8f6f4d]"
+                    checked={cat === "ALL"}
+                    disabled
+                    className="w-3.5 h-3.5 rounded-none border border-white/50 bg-transparent text-white focus:ring-0 focus:outline-none accent-[#8f6f4d]"
                   />
                   <span>{cat}</span>
                 </label>
@@ -85,23 +71,22 @@ export default function Footer() {
             <div className="flex items-center border border-white/30 hover:border-white/60 focus-within:border-white transition-colors bg-white/5 px-3 py-2 flex-1 lg:max-w-md">
               <input
                 type="email"
-                required
-                placeholder="EMAIL ADDRESS"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                placeholder="SIGN-UP COMING SOON"
+                disabled
                 className="w-full bg-transparent text-white placeholder:text-stone-500 text-xs font-mono tracking-[0.16em] uppercase focus:outline-none"
               />
               <button
-                type="submit"
-                className="group inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.16em] uppercase text-white hover:text-[#c28b5b] transition-colors font-mono cursor-pointer shrink-0 pl-3 border-l border-white/20"
+                type="button"
+                disabled
+                className="group inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.16em] uppercase text-stone-500 font-mono cursor-not-allowed shrink-0 pl-3 border-l border-white/20"
               >
-                <span>SUBMIT</span>
+                <span>COMING SOON</span>
                 <span className="inline-block transition-transform duration-200 group-hover:translate-x-1">
                   &rarr;
                 </span>
               </button>
             </div>
-          </form>
+          </div>
         </div>
 
         {/* ================= 3. MAIN FOOTER LINKS & DETAILS ================= */}
@@ -124,27 +109,33 @@ export default function Footer() {
                   >
                     REWARDS
                   </a>
-                  <Link href="#account" className="block hover:text-[#c28b5b] transition-colors">
-                    ACCOUNT
-                  </Link>
-                  <Link href="#help" className="block hover:text-[#c28b5b] transition-colors">
+                  <a
+                    href="mailto:culture@pappyneedles.co.uk?subject=Account%20assistance"
+                    className="block hover:text-[#c28b5b] transition-colors"
+                  >
+                    ACCOUNT HELP
+                  </a>
+                  <Link href="/guide" className="block hover:text-[#c28b5b] transition-colors">
                     HELP CENTER
                   </Link>
-                  <Link href="#support" className="block hover:text-[#c28b5b] transition-colors">
+                  <a href="https://wa.me/2348166633664" className="block hover:text-[#c28b5b] transition-colors">
                     SUPPORT
-                  </Link>
+                  </a>
                 </div>
 
                 <div className="space-y-3">
-                  <Link href="#reviews" className="block hover:text-[#c28b5b] transition-colors">
-                    REVIEWS
+                  <Link href="/guide" className="block hover:text-[#c28b5b] transition-colors">
+                    STYLE &amp; CARE GUIDES
                   </Link>
                   <Link href="/returns" className="block hover:text-[#c28b5b] transition-colors">
                     RETURNS &amp; REFUND POLICY
                   </Link>
-                  <Link href="/returns" className="block hover:text-[#c28b5b] transition-colors">
-                    RETURNS PORTAL
-                  </Link>
+                  <a
+                    href="mailto:culture@pappyneedles.co.uk?subject=Return%20request"
+                    className="block hover:text-[#c28b5b] transition-colors"
+                  >
+                    REQUEST A RETURN
+                  </a>
                 </div>
 
                 <div className="space-y-3">
@@ -156,10 +147,13 @@ export default function Footer() {
                   >
                     CONTACT
                   </a>
-                  <Link href="#careers" className="block hover:text-[#c28b5b] transition-colors">
+                  <a
+                    href="mailto:culture@pappyneedles.co.uk?subject=Careers%20enquiry"
+                    className="block hover:text-[#c28b5b] transition-colors"
+                  >
                     CAREERS
-                  </Link>
-                  <Link href="#flagship" className="block hover:text-[#c28b5b] transition-colors">
+                  </a>
+                  <Link href="#store" className="block hover:text-[#c28b5b] transition-colors">
                     FLAGSHIP STORE
                   </Link>
                 </div>
@@ -214,7 +208,7 @@ export default function Footer() {
           </div>
 
           {/* The Store Address (Col 9 to 12) */}
-          <div className="lg:col-span-4 flex flex-col sm:flex-row sm:items-start justify-between gap-8 lg:border-l border-white/15 lg:pl-8">
+          <div id="store" className="lg:col-span-4 flex flex-col sm:flex-row sm:items-start justify-between gap-8 lg:border-l border-white/15 lg:pl-8 scroll-mt-24">
             <div className="flex items-start gap-4">
               <span className="text-[10px] font-mono tracking-[0.2em] uppercase text-stone-500 font-bold [writing-mode:vertical-lr] rotate-180">
                 THE STORE
@@ -233,7 +227,7 @@ export default function Footer() {
 
             {/* Country Selector */}
             <div className="flex flex-col items-start sm:items-end justify-between self-end sm:self-auto space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 border border-white/20 hover:border-white text-[11px] font-mono uppercase tracking-[0.14em] transition-colors cursor-pointer bg-black/40">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 border border-white/20 text-[11px] font-mono uppercase tracking-[0.14em] bg-black/40">
                 <span>CURRENCY: NGN (₦)</span>
               </div>
             </div>

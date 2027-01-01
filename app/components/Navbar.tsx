@@ -12,7 +12,6 @@ import {
   ShoppingBag,
   ChevronDown,
   ChevronUp,
-  ChevronRight,
   ArrowRight,
 } from "lucide-react";
 import { useCart } from "../context/CartContext";
@@ -55,25 +54,23 @@ const menuData: Record<string, CategoryMenuData> = {
   MENS: {
     allTitle: "ALL MEN'S",
     links: [
-      { label: "PRODUCT TYPE", hasArrow: true, href: "#product-type" },
-      { label: "COLLECTIONS", hasArrow: true, href: "#collections" },
-      { label: "NEW ARRIVALS", href: "#new-arrivals" },
-      { label: "TRENDING", href: "#trending" },
-      { label: "GUIDES", hasArrow: true, href: "#guides" },
-      { label: "BACK IN STOCK", href: "#back-in-stock" },
-      { label: "BEST SELLERS", href: "#best-sellers" },
-      { label: "SALE", isRed: true, href: "#sale" },
+      { label: "PRODUCT TYPE", hasArrow: true, href: "/category/mens" },
+      { label: "COLLECTIONS", hasArrow: true, href: "/collections/imoleayo" },
+      { label: "NEW ARRIVALS", href: "/category/mens?filter=new" },
+      { label: "TRENDING", href: "/category/mens?filter=trending" },
+      { label: "GUIDES", hasArrow: true, href: "/guide" },
+      { label: "SALE", isRed: true, href: "/sale" },
     ],
     cards: [
       {
         title: "TRANSITIONAL LAYERS",
         image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_1e3nxp1e3nxp1e3n.png",
-        href: "#transitional-layers",
+        href: "/category/mens",
       },
       {
         title: "THE CRAFTED COLLECTION",
         image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/IMG_1902.JPG-scaled.jpeg",
-        href: "#crafted-collection",
+        href: "/collections/imoleayo",
         badge: "Crafted",
       },
     ],
@@ -82,25 +79,22 @@ const menuData: Record<string, CategoryMenuData> = {
   WOMENS: {
     allTitle: "ALL WOMEN'S",
     links: [
-      { label: "PRODUCT TYPE", hasArrow: true, href: "#product-type" },
-      { label: "COLLECTIONS", hasArrow: true, href: "#collections" },
-      { label: "NEW ARRIVALS", href: "#new-arrivals" },
-      { label: "BEST SELLERS", href: "#best-sellers" },
-      { label: "DRESSES & TOPS", href: "#dresses" },
-      { label: "TROUSERS & DENIM", href: "#denim" },
-      { label: "OUTERWEAR", href: "#outerwear" },
-      { label: "SALE", isRed: true, href: "#sale" },
+      { label: "PRODUCT TYPE", hasArrow: true, href: "/category/womens" },
+      { label: "COLLECTIONS", hasArrow: true, href: "/collections/imoleayo" },
+      { label: "NEW ARRIVALS", href: "/category/womens?filter=new" },
+      { label: "DRESSES & TOPS", href: "/product/10" },
+      { label: "SALE", isRed: true, href: "/sale" },
     ],
     cards: [
       {
         title: "CULTURE CO-ORD SET",
         image: "https://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-15-at-6.32.56-PM.jpeg",
-        href: "#coord-set",
+        href: "/product/9",
       },
       {
         title: "ADIRE RUFFLE SET",
         image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-15-at-7.07.12-PM-1.jpeg",
-        href: "#adire-ruffle",
+        href: "/product/10",
       },
     ],
     featuredImage: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-15-at-6.32.56-PM-2.jpeg",
@@ -108,24 +102,20 @@ const menuData: Record<string, CategoryMenuData> = {
   GOODS: {
     allTitle: "ALL GOODS",
     links: [
-      { label: "HEADWEAR & CAPS", href: "#headwear" },
-      { label: "LEATHER GOODS", hasArrow: true, href: "#leather" },
-      { label: "BAGS & BACKPACKS", href: "#bags" },
-      { label: "HOME & CAMPING", href: "#home" },
-      { label: "JEWELRY & ACCESSORIES", href: "#jewelry" },
-      { label: "GIFT CARDS", href: "#gift-cards" },
-      { label: "SALE", isRed: true, href: "#sale" },
+      { label: "HEADWEAR & CAPS", href: "/product/12" },
+      { label: "BAGS & BACKPACKS", href: "/product/11" },
+      { label: "SALE", isRed: true, href: "/sale" },
     ],
     cards: [
       {
         title: "CANVAS & LEATHER PACKS",
         image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.19-PM-1.jpeg",
-        href: "#packs",
+        href: "/product/11",
       },
       {
         title: "TRADITIONAL FILA CAPS",
         image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.31-PM.jpeg",
-        href: "#provisions",
+        href: "/product/12",
       },
     ],
     featuredImage: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.20-PM.jpeg",
@@ -133,22 +123,18 @@ const menuData: Record<string, CategoryMenuData> = {
   SALE: {
     allTitle: "ALL SALE ITEMS",
     links: [
-      { label: "MEN'S SALE", hasArrow: true, href: "#mens-sale" },
-      { label: "WOMEN'S SALE", hasArrow: true, href: "#womens-sale" },
-      { label: "GOODS ON SALE", href: "#goods-sale" },
-      { label: "FINAL CHANCE", isRed: true, href: "#final-chance" },
-      { label: "LAST SIZES", href: "#last-sizes" },
+      { label: "CURRENT SALE AVAILABILITY", href: "/sale" },
     ],
     cards: [
       {
-        title: "UP TO 40% OFF OUTERWEAR",
+        title: "SALE AVAILABILITY",
         image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_awan4lawan4lawan.png",
-        href: "#outerwear-sale",
+        href: "/sale",
       },
       {
-        title: "ARCHIVE SALE DROP",
+        title: "EXPLORE CURRENT COLLECTIONS",
         image: "https://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_7ki52w7ki52w7ki5.png",
-        href: "#archive-sale",
+        href: "/sale",
       },
     ],
     featuredImage: "https://pappyneedles.co.uk/wp-content/uploads/2026/08/Gemini_Generated_Image_nxqu3fnxqu3fnxqu.png",
@@ -187,8 +173,10 @@ export default function Navbar() {
           </button>
           <button
             type="button"
-            aria-label="Search"
-            className="text-black hover:text-[#8f6f4d] transition-colors p-1 cursor-pointer"
+            aria-label="Search is not available yet"
+            title="Search is not available yet"
+            disabled
+            className="text-stone-400 p-1 cursor-not-allowed"
           >
             <Search size={22} strokeWidth={1.5} />
           </button>
@@ -203,13 +191,13 @@ export default function Navbar() {
 
         {/* Right: Account & Cart with Badge (2) */}
         <div className="flex items-center gap-4">
-          <button
-            type="button"
-            aria-label="Account"
-            className="text-black hover:text-[#8f6f4d] transition-colors p-1 cursor-pointer"
+          <a
+            href="mailto:culture@pappyneedles.co.uk?subject=Account%20assistance"
+            aria-label="Contact us for account assistance"
+            className="text-black hover:text-[#8f6f4d] transition-colors p-1"
           >
             <UserRound size={22} strokeWidth={1.5} />
-          </button>
+          </a>
           <button
             type="button"
             onClick={openCart}
@@ -260,8 +248,10 @@ export default function Navbar() {
             <PCoLogo className="text-black" />
             <button
               type="button"
-              aria-label="Search"
-              className="p-1 -mr-1 text-black hover:text-[#8f6f4d] active:scale-95 transition-transform cursor-pointer"
+              aria-label="Search is not available yet"
+              title="Search is not available yet"
+              disabled
+              className="p-1 -mr-1 text-stone-400 cursor-not-allowed"
             >
               <Search size={20} strokeWidth={1.5} />
             </button>
@@ -308,7 +298,7 @@ export default function Navbar() {
                       {catData && (
                         <div className="pl-2.5 space-y-2.5 pb-2 pt-1 border-l-2 border-stone-200">
                           <Link
-                            href={cat === "SALE" ? "#sale" : `/category/${cat.toLowerCase()}`}
+                            href={cat === "SALE" ? "/sale" : `/category/${cat.toLowerCase()}`}
                             onClick={() => setMobileMenuOpen(false)}
                             className="block text-[11px] font-extrabold tracking-[0.14em] text-[#8f6f4d] uppercase hover:underline"
                           >
@@ -346,14 +336,14 @@ export default function Navbar() {
                 }`}
             >
               <Link
-                href="#lookbook"
+                href="/#lookbook"
                 onClick={() => setMobileMenuOpen(false)}
                 className="block text-xs font-black tracking-[0.16em] uppercase text-black hover:text-[#8f6f4d] transition-colors"
               >
                 LOOKBOOK
               </Link>
               <Link
-                href="#brand"
+                href="/#brand"
                 onClick={() => setMobileMenuOpen(false)}
                 className="block text-xs font-black tracking-[0.16em] uppercase text-black hover:text-[#8f6f4d] transition-colors"
               >
@@ -381,18 +371,11 @@ export default function Navbar() {
           >
             <div className="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase">
               <Link
-                href="#account"
+                href="mailto:culture@pappyneedles.co.uk?subject=Account%20assistance"
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center gap-2 text-stone-800 hover:text-black transition-colors"
               >
-                <UserRound size={16} /> ACCOUNT
-              </Link>
-              <Link
-                href="#wishlist"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center gap-2 text-stone-800 hover:text-black transition-colors"
-              >
-                <Bookmark size={16} /> SAVED
+                <UserRound size={16} /> ACCOUNT HELP
               </Link>
             </div>
           </div>
@@ -432,7 +415,7 @@ export default function Navbar() {
             })}
 
             <Link
-              href="#lookbook"
+              href="/#lookbook"
               onMouseEnter={() => setActiveMenu(null)}
               className="transition-colors py-1 uppercase border-b border-transparent hover:border-[#8f6f4d] hover:text-[#8f6f4d]"
             >
@@ -451,7 +434,7 @@ export default function Navbar() {
           <div className="flex items-center gap-6">
             <div className="flex items-center gap-8 text-[10.5px] font-semibold tracking-[0.15em]">
               <Link
-                href="#brand"
+                href="/#brand"
                 onMouseEnter={() => setActiveMenu(null)}
                 className="transition-colors uppercase border-b border-transparent hover:border-[#8f6f4d] hover:text-[#8f6f4d]"
               >
@@ -471,25 +454,29 @@ export default function Navbar() {
             <div className="flex items-center gap-4">
               <button
                 type="button"
-                aria-label="Search"
-                className="cursor-pointer hover:text-[#8f6f4d] transition-colors"
+                aria-label="Search is not available yet"
+                title="Search is not available yet"
+                disabled
+                className="cursor-not-allowed text-stone-400"
               >
                 <Search size={20} strokeWidth={1.5} />
               </button>
               <button
                 type="button"
-                aria-label="Wishlist"
-                className="cursor-pointer hover:text-[#8f6f4d] transition-colors"
+                aria-label="Saved items are not available yet"
+                title="Saved items are not available yet"
+                disabled
+                className="cursor-not-allowed text-stone-400"
               >
                 <Bookmark size={18} strokeWidth={1.5} />
               </button>
-              <button
-                type="button"
-                aria-label="Account"
-                className="cursor-pointer hover:text-[#8f6f4d] transition-colors"
+              <a
+                href="mailto:culture@pappyneedles.co.uk?subject=Account%20assistance"
+                aria-label="Contact us for account assistance"
+                className="hover:text-[#8f6f4d] transition-colors"
               >
                 <UserRound size={19} strokeWidth={1.5} />
-              </button>
+              </a>
 
               <button
                 type="button"
@@ -526,7 +513,7 @@ export default function Navbar() {
             <div className="space-y-4">
               {/* Main ALL Category Link */}
               <Link
-                href={activeMenu && activeMenu !== "SALE" ? `/category/${activeMenu.toLowerCase()}` : "#sale"}
+                href={activeMenu && activeMenu !== "SALE" ? `/category/${activeMenu.toLowerCase()}` : "/sale"}
                 className="block text-[11px] font-extrabold tracking-[0.18em] text-black uppercase hover:text-[#8f6f4d] transition-colors"
               >
                 {currentCategory.allTitle}
@@ -585,13 +572,13 @@ export default function Navbar() {
           </div>
 
           {/* Middle Column: Large Portrait Editorial Showcase — fills edge to edge */}
-          <div className="w-[380px] lg:w-[420px] shrink-0 h-full overflow-hidden bg-white relative group cursor-pointer">
+          <div className="w-[380px] lg:w-[420px] shrink-0 h-full overflow-hidden bg-white relative">
             <Image
               src={currentCategory.featuredImage}
               alt="Featured Editorial"
               fill
               priority
-              className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-700 ease-out"
+              className="object-cover object-center"
               sizes="(max-width: 1024px) 380px, 420px"
             />
             <div className="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors" />

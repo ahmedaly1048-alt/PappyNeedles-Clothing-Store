@@ -83,7 +83,7 @@ export default function TrustFeatures() {
                 </p>
 
                 {/* Information Circle Icon */}
-                {item.id === 4 ? (
+                {item.id === 2 || item.id === 4 ? (
                   <Link
                     href="/returns"
                     aria-label={`Read the returns and refund policy`}
@@ -91,15 +91,7 @@ export default function TrustFeatures() {
                   >
                     <span className="font-mono text-[11px] leading-none">i</span>
                   </Link>
-                ) : (
-                  <button
-                    type="button"
-                    aria-label={`More details on ${item.title}`}
-                    className="mt-1 flex h-5 w-5 items-center justify-center rounded-full border border-black/80 text-black/80 hover:border-black hover:text-black transition-colors cursor-pointer"
-                  >
-                    <span className="font-mono text-[11px] leading-none">i</span>
-                  </button>
-                )}
+                ) : null}
               </div>
             </SwiperSlide>
           ))}
@@ -142,7 +134,7 @@ export default function TrustFeatures() {
             </p>
 
             {/* Information Circle Icon */}
-            {item.id === 4 ? (
+            {item.id === 2 || item.id === 4 ? (
               <Link
                 href="/returns"
                 aria-label="Read the returns and refund policy"
@@ -150,15 +142,7 @@ export default function TrustFeatures() {
               >
                 <span className="font-mono text-[11px] leading-none">i</span>
               </Link>
-            ) : (
-              <button
-                type="button"
-                aria-label={`More details on ${item.title}`}
-                className="flex h-5 w-5 items-center justify-center rounded-full border border-black/60 text-stone-600 hover:border-black hover:text-black transition-colors cursor-pointer"
-              >
-                <span className="font-mono text-[11px] leading-none">i</span>
-              </button>
-            )}
+            ) : null}
           </div>
         ))}
       </div>

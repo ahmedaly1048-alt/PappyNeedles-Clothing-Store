@@ -93,7 +93,7 @@ export default function ReturnsPolicyPage() {
             <p>
               Website:{" "}
               <a
-                href="http://www.pappyneedlesculture.com"
+                href="https://www.pappyneedlesculture.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold underline decoration-stone-400 underline-offset-4 hover:text-[#8f6f4d]"

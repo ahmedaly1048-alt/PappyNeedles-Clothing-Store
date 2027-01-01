@@ -302,9 +302,12 @@ export default function ProductDetailPage({
                 <p className="text-[10px] font-mono font-bold tracking-[0.16em] uppercase text-black">
                   SIZE: <span className="text-stone-600">{selectedSize || "SELECT A SIZE"}</span>
                 </p>
-                <button type="button" className="text-[9.5px] font-mono tracking-[0.12em] uppercase text-stone-500 underline underline-offset-4 hover:text-black transition-colors cursor-pointer">
+                <Link
+                  href="/guide#size-guide"
+                  className="text-[9.5px] font-mono tracking-[0.12em] uppercase text-stone-500 underline underline-offset-4 hover:text-black transition-colors"
+                >
                   SIZE GUIDE
-                </button>
+                </Link>
               </div>
               <div className="flex flex-wrap gap-2">
                 {product.sizes?.map((size) => (

@@ -43,10 +43,13 @@ export function generateStaticParams() {
 
 export default async function CategoryPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ category: string }>;
+  searchParams: Promise<{ filter?: string }>;
 }) {
   const { category } = await params;
+  const { filter } = await searchParams;
 
   if (!Object.prototype.hasOwnProperty.call(categoryData, category)) {
     notFound();
@@ -55,6 +58,8 @@ export default async function CategoryPage({
   const key = category as CategoryKey;
   const data = categoryData[key];
   const productCount = allProducts.filter((product) => product.category === key).length;
+  const initialFilter =
+    filter === "new" ? "NEW" : filter === "trending" ? "TRENDING" : "ALL";
 
   return (
     <main className="min-h-screen bg-white text-black">
@@ -113,6 +118,58 @@ export default async function CategoryPage({
               Stories in the collection
             </p>
             <div className="mt-8 grid grid-cols-1 md:grid-cols-2 md:divide-x divide-black">
+              <article
+                id="imoleayo-story"
+                className="mb-10 border-b border-black pb-10 md:col-span-2"
+              >
+                <h2 className="text-2xl font-black uppercase tracking-tight sm:text-3xl">
+                  Imoleayo
+                </h2>
+                <p className="mt-2 text-xs font-mono font-bold tracking-[0.12em] uppercase text-[#8f6f4d]">
+                  The Light of Joy
+                </p>
+                <div className="mt-5 max-w-4xl space-y-4 text-sm leading-relaxed text-stone-700">
+                  <p>
+                    Imoleayo is more than a collection; it is a living autobiography. In the
+                    Yoruba culture of Southwestern Nigeria, Imoleayo translates to “The Light
+                    of Joy.” To me, it is a name rooted in divine illumination—a testament to
+                    the grace that has guided my hands since I first entered the world of
+                    fashion as a young dreamer.
+                  </p>
+                  <p>
+                    This collection is a bridge between memory and manifestation. The name
+                    itself is a family prayer, shared with my first sibling, whose unwavering
+                    support has been my North Star. Through her, and through my faith, I learned
+                    that even the most challenging paths lead toward the light.
+                  </p>
+                  <p>
+                    Imoleayo returns to the soul of African craftsmanship. By reimagining the
+                    structural richness of Aso-Oke and the storied patterns of Adire, the
+                    collection blends traditional history with contemporary silhouettes.
+                    These are pieces designed for the cross-generational spirit—where the
+                    wisdom of the old meets the energy of the young.
+                  </p>
+                  <p>
+                    This collection marks a definitive evolution in my creative journey. It
+                    represents my first independently conceived and directed runway show—a
+                    dream forged through resilience and brought to life through faith.
+                  </p>
+                  <p>
+                    Every stitch is a narrative; every texture is an emotional connection.
+                    Imoleayo is not merely designed to be worn—it is designed to be felt. It
+                    is an invitation to inhabit hope, elegance, and celebration.
+                  </p>
+                </div>
+                <p className="mt-6 font-mono text-xs font-bold uppercase leading-6 tracking-[0.12em] text-[#8f6f4d]">
+                  This is not simply fashion.
+                  <br />
+                  This is prayer in fabric.
+                  <br />
+                  This is joy in motion.
+                  <br />
+                  This is Imoleayo.
+                </p>
+              </article>
               <article id="temidayo-story" className="scroll-mt-24 md:pr-10 pb-10 md:pb-0">
                 <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight">
                   Temidayo
@@ -180,7 +237,11 @@ export default async function CategoryPage({
         </section>
       )}
 
-      <CategoryProducts category={key} />
+      <CategoryProducts
+        key={`${key}-${initialFilter}`}
+        category={key}
+        initialFilter={initialFilter}
+      />
       <Footer />
     </main>
   );

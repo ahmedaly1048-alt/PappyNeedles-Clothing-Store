@@ -1,6 +1,6 @@
 export default function FounderStory() {
   return (
-    <section className="w-full border-b border-black bg-[#F5F3ED] text-black select-none">
+    <section id="brand" className="w-full scroll-mt-24 border-b border-black bg-[#F5F3ED] text-black select-none">
       <div className="grid grid-cols-1 lg:grid-cols-[0.7fr_1.3fr]">
         <header className="flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-black px-6 py-10 sm:px-10 sm:py-14 lg:px-12 lg:py-16">
           <div>
