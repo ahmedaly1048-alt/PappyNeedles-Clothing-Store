@@ -67,7 +67,8 @@ export const allProducts: ProductItem[] = [
     isNew: true,
     isTrending: false,
     images: [
-      "http://pappyneedles.co.uk/wp-content/uploads/2026/08/IMG_1902.JPG-scaled.jpeg"
+      "/products/imoleayo-classic-weave-1.png",
+      "/products/imoleayo-classic-weave-2.png"
     ],
     description:
       "A timeless study in textile craftsmanship. The Imoleayo Classic Weave Suit showcases intricate artisanal geometric weave patterns, complete with horn buttons and unstructured soft shoulders for uncompromised elegance.",

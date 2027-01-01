@@ -15,6 +15,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { useCart } from "../context/CartContext";
+import { useCurrency } from "../context/CurrencyContext";
 
 interface CategoryMenuData {
   allTitle: string;
@@ -143,6 +144,7 @@ const menuData: Record<string, CategoryMenuData> = {
 
 export default function Navbar() {
   const { openCart, cartCount } = useCart();
+  const { currency, setCurrency } = useCurrency();
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileExpandedCat, setMobileExpandedCat] = useState<string | null>(null);
@@ -163,6 +165,21 @@ export default function Navbar() {
       <nav className="flex md:hidden items-center justify-between px-5 py-4 w-full bg-white text-black border-b border-black/20">
         {/* Left: Hamburger & Search */}
         <div className="flex items-center gap-4">
+          <label className="sr-only" htmlFor="currency-selector">
+            Currency
+          </label>
+          <select
+            id="currency-selector"
+            value={currency}
+            onChange={(event) => setCurrency(event.target.value)}
+            className="border border-stone-300 bg-white px-2 py-1 text-[10px] font-bold tracking-[0.08em] text-black outline-none"
+            aria-label="Select currency"
+          >
+            <option value="GBP">GBP £</option>
+            <option value="NGN">NGN ₦</option>
+            <option value="USD">USD $</option>
+            <option value="EUR">EUR €</option>
+          </select>
           <button
             type="button"
             aria-label="Open menu"

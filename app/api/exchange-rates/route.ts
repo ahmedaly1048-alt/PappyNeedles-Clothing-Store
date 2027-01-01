@@ -5,7 +5,7 @@ export async function GET(request: Request) {
   const to = (searchParams.get('to') || 'PKR').toUpperCase();
   const apiKey = (process.env.EXCHANGE_RATE_API || '').replace(/['"]/g, '').trim();
 
-  if (!apiKey || to === 'NGN') {
+  if (to === 'NGN') {
     return NextResponse.json({
       result: 'success',
       base_code: 'NGN',
@@ -15,11 +15,22 @@ export async function GET(request: Request) {
   }
 
   try {
-    const res = await fetch(`https://v6.exchangerate-api.com/v6/${apiKey}/pair/NGN/${to}`, {
-      cache: 'no-store',
-    });
+    const url = apiKey
+      ? `https://v6.exchangerate-api.com/v6/${apiKey}/pair/NGN/${to}`
+      : `https://open.er-api.com/v6/latest/NGN`;
+    const res = await fetch(url, { cache: 'no-store' });
     const data = await res.json();
-    return NextResponse.json(data);
+    if (apiKey) {
+      return NextResponse.json(data);
+    }
+
+    const conversionRate = data?.rates?.[to];
+    return NextResponse.json({
+      result: conversionRate ? 'success' : 'error',
+      base_code: 'NGN',
+      target_code: to,
+      conversion_rate: conversionRate,
+    });
   } catch (error) {
     console.error('Exchange rate API error:', error);
     return NextResponse.json(
