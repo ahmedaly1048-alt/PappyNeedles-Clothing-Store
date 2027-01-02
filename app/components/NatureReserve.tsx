@@ -43,7 +43,7 @@ export default function NatureReserve() {
             {/* CTA Link */}
             <div className="pt-2">
               <Link
-                href="/collections/imoleayo"
+                href="/collections/4dculture"
                 className="group inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-bold tracking-[0.16em] uppercase text-[#8f6f4d] hover:text-black transition-colors font-mono cursor-pointer"
               >
                 <span className="underline underline-offset-4">
