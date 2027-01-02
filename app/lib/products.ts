@@ -321,7 +321,7 @@ export const allProducts: ProductItem[] = [
     isNew: true,
     isTrending: true,
     images: [
-      "/newp1.jpeg",
+      "/products/4dculture-totebag.png",
     ],
     description:
       "The 4DCulture Totebag is designed for effortless everyday use, featuring bold heritage stripes and comfortable carry handles.",

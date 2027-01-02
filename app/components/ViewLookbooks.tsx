@@ -10,6 +10,7 @@ interface LookbookArticle {
   image: string;
   href: string;
   description: string;
+  imagePosition?: string;
 }
 
 const articles: LookbookArticle[] = [
@@ -23,24 +24,26 @@ const articles: LookbookArticle[] = [
   },
   {
     id: 2,
-    title: "4DCULTURE — ASO OFI DUFFLE BAG",
-    image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.19-PM-1.jpeg",
-    href: "/product/11",
+    title: "TEMIDAYO — MINE IS JOY",
+    image: "/products/temidayo-lookbook-final.png",
+    href: "/category/mens#temidayo-story",
+    imagePosition: "object-top",
     description:
-      "Where heritage meets modern fashion. The 4DCulture Duffle Bag transforms traditional Aso-Oke craft into a contemporary travel piece rooted in African identity and made for a global reach.",
+      "The continuation of Imoleayo — The Light of Joy. Temidayo celebrates the resilience, sacrifice, and courage behind the journey from struggle to success, and the joy that follows.",
   },
   {
     id: 3,
-    title: "4DCULTURE — ASO OFI FILA",
-    image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.31-PM.jpeg",
-    href: "/product/12",
+    title: "ASO ALÁRÀBARÀ — MANY COLOURS",
+    image: "/products/aso-alarabara-lookbook-final.png",
+    href: "/category/mens#aso-alarabara-story",
+    imagePosition: "object-top",
     description:
-      "A celebration of Yoruba tradition reimagined for today. The 4DCulture Fila brings cultural pride, expressive Aso-Oke weaving and contemporary refinement into one timeless statement.",
+      "Inspired by Joseph’s coat of many colours, this collection reimagines a story of identity, distinction, faith, and enduring light through African textiles and craftsmanship.",
   },
   {
     id: 4,
-    title: "4DCULTURE — HANDWOVEN GOODS",
-    image: "http://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA00731.jpg",
+    title: "4DCULTURE - HANDWOVEN GOODS",
+    image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA00731.jpg",
     href: "/category/goods",
     description:
       "From Adire-inspired dyes to carefully crafted accessories, every piece celebrates African artistry. Natural textures, sculptural details, and handcrafted finishes give each design a story of its own.",
@@ -83,7 +86,7 @@ export default function ViewLookbooks() {
                 src={item.image}
                 alt={item.title}
                 fill
-                className="object-cover object-center transition-transform duration-500 ease-out"
+                className={`object-cover ${item.imagePosition || "object-center"} transition-transform duration-500 ease-out`}
                 sizes="(max-width: 768px) 100vw, 33vw"
               />
             </Link>

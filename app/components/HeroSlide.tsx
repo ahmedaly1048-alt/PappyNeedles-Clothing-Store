@@ -25,7 +25,7 @@ const slidesData: SlideItem[] = [
   {
     id: 1,
     image: "/hero1.jpeg",
-    title: "PAPPYNEEDLES 2026",
+    title: "PAPPYNEEDLES 2027",
     buttons: [
       { label: "SHOP MEN'S", href: "/category/mens" },
       { label: "SHOP WOMEN'S", href: "/category/womens" },
