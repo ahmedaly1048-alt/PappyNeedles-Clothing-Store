@@ -164,22 +164,7 @@ export default function Navbar() {
       {/* ================= MOBILE HEADER (matches screenshot) ================= */}
       <nav className="flex md:hidden items-center justify-between px-5 py-4 w-full bg-white text-black border-b border-black/20">
         {/* Left: Hamburger & Search */}
-        <div className="flex items-center gap-4">
-          <label className="sr-only" htmlFor="currency-selector">
-            Currency
-          </label>
-          <select
-            id="currency-selector"
-            value={currency}
-            onChange={(event) => setCurrency(event.target.value)}
-            className="border border-stone-300 bg-white px-2 py-1 text-[10px] font-bold tracking-[0.08em] text-black outline-none"
-            aria-label="Select currency"
-          >
-            <option value="GBP">GBP £</option>
-            <option value="NGN">NGN ₦</option>
-            <option value="USD">USD $</option>
-            <option value="EUR">EUR €</option>
-          </select>
+        <div className="flex items-center gap-3">
           <button
             type="button"
             aria-label="Open menu"
@@ -394,6 +379,20 @@ export default function Navbar() {
               >
                 <UserRound size={16} /> ACCOUNT HELP
               </Link>
+              <label className="flex items-center gap-2">
+                <span className="text-[9px]">CURRENCY</span>
+                <select
+                  value={currency}
+                  onChange={(event) => setCurrency(event.target.value)}
+                  className="border border-stone-300 bg-white px-2 py-1.5 text-[10px] font-bold text-black outline-none"
+                  aria-label="Select currency"
+                >
+                  <option value="GBP">GBP £</option>
+                  <option value="NGN">NGN ₦</option>
+                  <option value="USD">USD $</option>
+                  <option value="EUR">EUR €</option>
+                </select>
+              </label>
             </div>
           </div>
         </div>
@@ -469,6 +468,21 @@ export default function Navbar() {
             </div>
 
             <div className="flex items-center gap-4">
+              <label className="sr-only" htmlFor="desktop-currency">
+                Currency
+              </label>
+              <select
+                id="desktop-currency"
+                value={currency}
+                onChange={(event) => setCurrency(event.target.value)}
+                className="border border-stone-300 bg-white px-2 py-1 text-[10px] font-bold tracking-[0.08em] text-black outline-none"
+                aria-label="Select currency"
+              >
+                <option value="GBP">GBP £</option>
+                <option value="NGN">NGN ₦</option>
+                <option value="USD">USD $</option>
+                <option value="EUR">EUR €</option>
+              </select>
               <button
                 type="button"
                 aria-label="Search is not available yet"

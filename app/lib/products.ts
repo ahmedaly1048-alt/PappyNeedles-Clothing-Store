@@ -217,7 +217,7 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 11,
-    title: "4D Culture Aso Ofi Duffle Bag",
+    title: "4DCulture Aso Ofi Duffle Bag",
     category: "goods",
     price: "₦80000",
     isNew: false,
@@ -236,7 +236,7 @@ export const allProducts: ProductItem[] = [
   },
   {
     id: 12,
-    title: "4D Culture Aso Ofi Fila",
+    title: "4DCulture Fila",
     category: "goods",
     price: "₦30000",
     isNew: false,
@@ -246,7 +246,7 @@ export const allProducts: ProductItem[] = [
       "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.20-PM.jpeg"
     ],
     description:
-      "The 4D Culture Fila offers a contemporary finishing touch to native and modern looks alike. Handwoven Aso Ofi forms a structured traditional silhouette with expressive diagonal striping.",
+      "The 4DCulture Fila offers a contemporary finishing touch to native and modern looks alike. Handwoven Aso Ofi forms a structured traditional silhouette with expressive diagonal striping.",
     material: "100% Handwoven Rigid Aso Ofi",
     fit: "Traditional Yoruba Fila Shape",
     care: "Dry clean or gentle spot clean only.",

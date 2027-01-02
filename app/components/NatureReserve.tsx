@@ -24,15 +24,20 @@ export default function NatureReserve() {
           <div className="max-w-[480px] space-y-5 sm:space-y-6">
             {/* Title */}
             <h2 className="text-lg sm:text-xl md:text-2xl lg:text-[28px] font-black tracking-[0.18em] uppercase text-black font-sans leading-tight">
-              ROOTED IN CULTURE
+              4DCULTURE
             </h2>
+            <p className="text-[10px] sm:text-xs font-bold tracking-[0.22em] uppercase text-[#8f6f4d]">
+              Where Heritage Meets Modern Fashion
+            </p>
 
             {/* Narrative Description */}
             <p className="font-mono text-xs sm:text-[13px] text-stone-800 leading-relaxed max-w-[440px] mx-auto">
-              PappyNeedles Culture celebrates Yoruba heritage through modern
-              luxury. Reimagined Aso Ofi and Adire textiles meet considered
-              silhouettes, exceptional craftsmanship, and contemporary elegance
-              in unisex pieces made to move African culture forward.
+              Africa Root. Global Reach. 4DCulture is the signature collection
+              of PappyNeedles Culture, inspired by the richness of African heritage
+              and traditional Yoruba textiles, particularly Aso-Oke and Adire.
+              We transform heritage fabrics into contemporary jackets, clothing,
+              bags and lifestyle pieces that connect tradition with today&apos;s
+              global fashion scene.
             </p>
 
             {/* CTA Link */}

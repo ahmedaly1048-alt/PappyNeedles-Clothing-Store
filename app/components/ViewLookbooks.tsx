@@ -16,31 +16,31 @@ const articles: LookbookArticle[] = [
   {
     id: 1,
     title: "IMOLEAYO — THE LIGHT OF JOY",
-    image: "/products/imoleayo-bomber-sunset-ember.png",
+    image: "/products/view-lookbook-imoleayo.png",
     href: "/collections/imoleayo",
     description:
       "A living autobiography rooted in Yoruba heritage, family, faith and the light that guides a creative journey. Aso-Oke and Adire meet contemporary silhouettes in a collection made to be felt.",
   },
   {
     id: 2,
-    title: "TEMIDAYO — MINE IS JOY",
-    image: "https://pappyneedles.co.uk/wp-content/uploads/2026/03/IMG-20260301-WA0059.jpg",
-    href: "/category/mens#temidayo-story",
+    title: "4DCULTURE — ASO OFI DUFFLE BAG",
+    image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.19-PM-1.jpeg",
+    href: "/product/11",
     description:
-      "The continuation of Imoleayo — The Light of Joy. Temidayo celebrates the resilience, sacrifice, and courage behind the journey from struggle to success, and the joy that follows.",
+      "Where heritage meets modern fashion. The 4DCulture Duffle Bag transforms traditional Aso-Oke craft into a contemporary travel piece rooted in African identity and made for a global reach.",
   },
   {
     id: 3,
-    title: "ASO ALÁRÀBARÀ — MANY COLOURS",
-    image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA0022.jpg",
-    href: "/category/mens#aso-alarabara-story",
+    title: "4DCULTURE — ASO OFI FILA",
+    image: "http://pappyneedles.co.uk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-16-at-10.11.31-PM.jpeg",
+    href: "/product/12",
     description:
-      "Inspired by Joseph’s coat of many colours, this collection reimagines a story of identity, distinction, faith, and enduring light through African textiles and craftsmanship.",
+      "A celebration of Yoruba tradition reimagined for today. The 4DCulture Fila brings cultural pride, expressive Aso-Oke weaving and contemporary refinement into one timeless statement.",
   },
   {
     id: 4,
-    title: "ARTISAN WOVEN GOODS",
-    image: "https://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA00731.jpg",
+    title: "4DCULTURE — HANDWOVEN GOODS",
+    image: "http://pappyneedles.co.uk/wp-content/uploads/2026/01/IMG-20260120-WA00731.jpg",
     href: "/category/goods",
     description:
       "From Adire-inspired dyes to carefully crafted accessories, every piece celebrates African artistry. Natural textures, sculptural details, and handcrafted finishes give each design a story of its own.",
